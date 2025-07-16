@@ -9,7 +9,8 @@
 <body>
   <header>
     <div class="logo">🦅 Falcon Real Estate</div>
-    <nav>
+    <div class="hamburger" onclick="toggleMenu()">☰</div>
+    <nav id="main-nav">
       <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="properties.html">Properties</a></li>
@@ -19,7 +20,8 @@
       </ul>
     </nav>
   </header>
-
+  
+  
   <section class="hero">
     <div class="hero-text">
       <h1>Luxury Properties in Greece & Istanbul</h1>
@@ -42,5 +44,12 @@
   <footer>
     <p>&copy; 2025 Falcon Real Estate. All rights reserved.</p>
   </footer>
+  
+  <script>
+    function toggleMenu() {
+      const nav = document.getElementById('main-nav');
+      nav.classList.toggle('show');
+    }
+  </script>
 </body>
 </html>
