@@ -20,7 +20,7 @@ const properties = [
     image: "../img/villa-mykonos.jpg",
     bedrooms: 2,
     bathrooms: 1,
-    visaEligible: true,
+    visaEligible: false,
     description: "Modern apartment in the heart of Istanbul, near all amenities. Ideal for rental investment and Golden Visa."
   },
   {
@@ -32,7 +32,7 @@ const properties = [
     image: "../img/apartment-istanbul.jpg",
     bedrooms: 2,
     bathrooms: 1,
-    visaEligible: false,
+    visaEligible: true,
     description: "Affordable apartment in central Athens. Great location for students or young professionals."
   }
 ];

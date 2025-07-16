@@ -201,3 +201,58 @@ footer {
   from {opacity: 0;}
   to {opacity: 1;}
 }
+
+
+/* Responsive Styles for Mobile */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 0.5rem;
+    width: 100%;
+    padding: 0.5rem 0;
+  }
+
+  .hero-text h1 {
+    font-size: 2rem;
+  }
+
+  .hero-text p {
+    font-size: 1rem;
+  }
+
+  .btn {
+    width: 100%;
+    text-align: center;
+    padding: 1rem;
+  }
+
+  .highlights {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .highlight-box {
+    width: 90%;
+  }
+
+  #filter-bar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .property-card {
+    width: 90%;
+    margin: 1rem auto;
+  }
+
+  .modal-content {
+    margin: 10% auto;
+    width: 90%;
+    padding: 1rem;
+  }
+}
