@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact – Falcon Real Estate</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">🦅 Falcon Real Estate</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="properties.html">Properties</a></li>
+        <li><a href="visa.html">Golden Visa</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="page-section">
+    <h1>Contact Falcon Real Estate</h1>
+    <p>Please fill out the form below and we’ll get back to you shortly.</p>
+
+    <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" class="contact-form">
+      <label for="firstName">First Name:</label>
+      <input type="text" name="First Name" id="firstName" required />
+
+      <label for="lastName">Last Name:</label>
+      <input type="text" name="Last Name" id="lastName" required />
+
+      <label for="email">Email Address:</label>
+      <input type="email" name="Email" id="email" required />
+
+      <label for="phone">Phone Number:</label>
+      <input type="tel" name="Phone" id="phone" required />
+
+      <label for="message">What are you looking for?</label>
+      <textarea name="Message" id="message" rows="5" required></textarea>
+
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Falcon Real Estate. All rights reserved.</p>
+  </footer>
+</body>
+</html>
