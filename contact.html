@@ -2,52 +2,148 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Contact – Falcon Real Estate</title>
+  <meta name="description" content="Contact Falcon Real Estate about property in Greece and Turkey, or the Golden Visa." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='12' fill='%230e1a2b'/><text x='50' y='70' font-size='62' text-anchor='middle' fill='%23b8975a' font-family='Georgia,serif'>F</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&family=Noto+Serif:wght@500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
-<body>
-    <header>
-        <div class="logo">🦅 Falcon Real Estate</div>
-        <div class="hamburger" onclick="toggleMenu()">☰</div>
-        <nav id="main-nav">
+<body data-title-key="title.contact">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="Falcon Real Estate – Home">
+        <span class="logo-mark">Falcon</span>
+        <span class="logo-sub">Real Estate</span>
+      </a>
+      <button class="hamburger" aria-expanded="false" aria-controls="main-nav" data-i18n-aria="menu.label" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="main-nav">
+        <ul>
+          <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+          <li><a href="properties.html" data-i18n="nav.properties">Properties</a></li>
+          <li><a href="visa.html" data-i18n="nav.visa">Golden Visa</a></li>
+          <li><a href="about.html" data-i18n="nav.about">About</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button data-lang="en" lang="en">EN</button>
+          <button data-lang="tr" lang="tr">TR</button>
+          <button data-lang="el" lang="el">EL</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow" data-i18n="contact.eyebrow">Get in touch</span>
+        <h1 data-i18n="contact.title">Contact us</h1>
+        <p data-i18n="contact.text">Fill out the form and we'll get back to you shortly.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-layout" id="contact-layout">
+        <div class="contact-card">
+          <form id="contact-form" class="contact-form">
+            <input type="hidden" name="_subject" value="New enquiry from the Falcon Real Estate website" />
+            <input type="hidden" name="Property" value="" />
+            <input type="hidden" name="Language" value="en" />
+
+            <div class="field">
+              <label for="firstName" data-i18n="form.first">First name</label>
+              <input type="text" name="First Name" id="firstName" autocomplete="given-name" required />
+            </div>
+            <div class="field">
+              <label for="lastName" data-i18n="form.last">Last name</label>
+              <input type="text" name="Last Name" id="lastName" autocomplete="family-name" required />
+            </div>
+            <div class="field">
+              <label for="email" data-i18n="form.email">Email</label>
+              <input type="email" name="email" id="email" autocomplete="email" required />
+            </div>
+            <div class="field">
+              <label for="phone" data-i18n="form.phone">Phone</label>
+              <input type="tel" name="Phone" id="phone" autocomplete="tel" />
+            </div>
+            <div class="field full">
+              <label for="interest" data-i18n="form.interest">I'm interested in</label>
+              <select name="Interest" id="interest">
+                <option value="Buying a home" data-i18n="form.opt.buy">Buying a home</option>
+                <option value="Investment property" data-i18n="form.opt.invest">Investment property</option>
+                <option value="Golden Visa / citizenship" data-i18n="form.opt.visa">Golden Visa / citizenship</option>
+                <option value="Other" data-i18n="form.opt.other">Something else</option>
+              </select>
+            </div>
+            <div class="field full">
+              <label for="message" data-i18n="form.message">What are you looking for?</label>
+              <textarea name="Message" id="message" rows="6" required></textarea>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-gold" data-i18n="form.send">Send message</button>
+              <p class="form-status" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+
+        <aside class="contact-card contact-details" data-contact-block>
+          <h2 data-i18n="contact.details">Contact details</h2>
           <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="properties.html">Properties</a></li>
-            <li><a href="visa.html">Golden Visa</a></li>
-            <li><a href="about.html">About Us</a></li>
-            <li><a href="contact.html">Contact</a></li>
+            <li data-contact="phone"><span class="label" data-i18n="contact.phone">Phone</span><a data-value></a></li>
+            <li data-contact="whatsapp"><span class="label" data-i18n="contact.whatsapp">WhatsApp</span><a data-value target="_blank" rel="noopener"></a></li>
+            <li data-contact="email"><span class="label" data-i18n="contact.email">Email</span><a data-value></a></li>
+            <li data-contact="address"><span class="label" data-i18n="contact.office">Office</span><a data-value target="_blank" rel="noopener"></a></li>
           </ul>
-        </nav>
-      </header>
-      
+        </aside>
+      </div>
+    </section>
+  </main>
 
-  <section class="page-section">
-    <h1>Contact Falcon Real Estate</h1>
-    <p>Please fill out the form below and we’ll get back to you shortly.</p>
-
-    <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" class="contact-form">
-      <label for="firstName">First Name:</label>
-      <input type="text" name="First Name" id="firstName" required />
-
-      <label for="lastName">Last Name:</label>
-      <input type="text" name="Last Name" id="lastName" required />
-
-      <label for="email">Email Address:</label>
-      <input type="email" name="Email" id="email" required />
-
-      <label for="phone">Phone Number:</label>
-      <input type="tel" name="Phone" id="phone" required />
-
-      <label for="message">What are you looking for?</label>
-      <textarea name="Message" id="message" rows="5" required></textarea>
-
-      <button type="submit" class="btn">Send Message</button>
-    </form>
-  </section>
-
-  <footer>
-    <p>&copy; 2025 Falcon Real Estate. All rights reserved.</p>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo">
+          <span class="logo-mark">Falcon</span>
+          <span class="logo-sub">Real Estate</span>
+        </a>
+        <p data-i18n="footer.tagline">Homes and investment property in Greece and Turkey.</p>
+      </div>
+      <div>
+        <h4 data-i18n="footer.explore">Explore</h4>
+        <ul>
+          <li><a href="properties.html" data-i18n="nav.properties">Properties</a></li>
+          <li><a href="visa.html" data-i18n="nav.visa">Golden Visa</a></li>
+          <li><a href="about.html" data-i18n="nav.about">About</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </div>
+      <div data-contact-block>
+        <h4 data-i18n="footer.contact">Get in touch</h4>
+        <ul>
+          <li data-contact="phone"><a data-value></a></li>
+          <li data-contact="whatsapp"><a target="_blank" rel="noopener">WhatsApp</a></li>
+          <li data-contact="email"><a data-value></a></li>
+          <li data-contact="address"><a data-value target="_blank" rel="noopener"></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      &copy; <span data-year>2026</span> Falcon Real Estate. <span data-i18n="footer.rights">All rights reserved.</span>
+    </div>
   </footer>
+
+  <a class="whatsapp-float" data-contact="whatsapp" target="_blank" rel="noopener" data-i18n-aria="wa.label" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.04 3C9 3 3.3 8.7 3.3 15.73c0 2.24.59 4.43 1.7 6.36L3.2 28.8l6.88-1.8a12.7 12.7 0 0 0 5.96 1.5h.01c7.03 0 12.74-5.7 12.74-12.74 0-3.4-1.33-6.6-3.73-9A12.66 12.66 0 0 0 16.04 3zm0 23.3h-.01c-1.9 0-3.76-.51-5.38-1.47l-.39-.23-4.08 1.07 1.09-3.98-.25-.41a10.55 10.55 0 0 1-1.62-5.62c0-5.84 4.75-10.6 10.6-10.6 2.83 0 5.49 1.1 7.49 3.11a10.53 10.53 0 0 1 3.1 7.5c0 5.84-4.76 10.6-10.55 10.6zm5.81-7.94c-.32-.16-1.88-.93-2.17-1.03-.29-.11-.5-.16-.71.16-.21.32-.82 1.03-1 1.24-.19.21-.37.24-.69.08-.32-.16-1.35-.5-2.56-1.58-.95-.85-1.59-1.89-1.77-2.21-.19-.32-.02-.49.14-.65.14-.14.32-.37.48-.56.16-.19.21-.32.32-.53.11-.21.05-.4-.03-.56-.08-.16-.71-1.71-.98-2.34-.26-.62-.52-.53-.71-.54h-.61c-.21 0-.56.08-.85.4-.29.32-1.11 1.09-1.11 2.65s1.14 3.08 1.3 3.29c.16.21 2.24 3.42 5.43 4.8.76.33 1.35.52 1.81.67.76.24 1.45.21 2 .13.61-.09 1.88-.77 2.14-1.51.27-.74.27-1.38.19-1.51-.08-.13-.29-.21-.61-.37z"/></svg>
+  </a>
+
+  <script src="js/config.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>
