@@ -17,6 +17,23 @@ function listHtml(lines) {
   return (lines || []).map(line => `<li>${escapeHtml(tr(line))}</li>`).join('');
 }
 
+function hasItems(list) {
+  return Array.isArray(list) && list.length > 0;
+}
+
+// A section with up to two columns. Empty columns are left out,
+// and if both are empty the whole section is left out.
+function twoColHtml(left, right) {
+  const cols = [left, right].filter(Boolean);
+  if (!cols.length) return '';
+  return `
+    <section class="section-tight">
+      <div class="container${cols.length === 2 ? ' two-col' : ''}">
+        ${cols.map(c => `<div>${c}</div>`).join('')}
+      </div>
+    </section>`;
+}
+
 function unitsTableHtml(p) {
   const showStatus = p.units.some(u => u.status);
   const area = n => (n == null ? '–' : formatNumber(n));
@@ -58,18 +75,19 @@ function unitsTableHtml(p) {
 function projectPageHtml(p) {
   const name = escapeHtml(tr(p.name));
   const gallery = p.gallery && p.gallery.length ? p.gallery : [{ src: p.image, alt: p.name }];
+  const sold = p.status === 'soldout';
   const status = p.status ? `<span class="badge-inline badge-${p.status}">${escapeHtml(t('status.' + p.status))}</span>` : '';
 
   return `
     <section class="project-hero">
       <div class="container">
         <a href="projects.html" class="back-link">← ${escapeHtml(t('project.back'))}</a>
-        <span class="eyebrow">${escapeHtml(tr(p.area))}</span>
+        ${p.area ? `<span class="eyebrow">${escapeHtml(tr(p.area))}</span>` : ''}
         <h1>${name}</h1>
         <ul class="project-facts project-facts-light">
           ${status ? `<li>${status}</li>` : ''}
-          <li>${escapeHtml(tr(p.summary))}</li>
-          <li>${escapeHtml(t('card.completion'))} ${escapeHtml(p.completion)}</li>
+          ${p.summary ? `<li>${escapeHtml(tr(p.summary))}</li>` : ''}
+          ${p.completion ? `<li>${escapeHtml(t('card.completion'))} ${escapeHtml(p.completion)}</li>` : ''}
         </ul>
       </div>
     </section>
@@ -84,25 +102,17 @@ function projectPageHtml(p) {
                 <img src="${g.src}" alt="" loading="lazy" />
               </button>`).join('')}
           </div>
-          <figcaption>${escapeHtml(t('project.renders'))}</figcaption>
+          <figcaption>${escapeHtml(t(p.renders ? 'project.renders' : 'project.photos'))}</figcaption>
         </figure>
       </div>
     </section>
 
-    <section class="section-tight">
-      <div class="container two-col">
-        <div>
-          <h2>${escapeHtml(t('project.about'))}</h2>
-          <p class="lead">${escapeHtml(tr(p.intro))}</p>
-        </div>
-        <div>
-          <h2>${escapeHtml(t('project.location'))}</h2>
-          <ul class="check-list">${listHtml(p.location)}</ul>
-        </div>
-      </div>
-    </section>
+    ${twoColHtml(
+      p.intro ? `<h2>${escapeHtml(t('project.about'))}</h2><p class="lead">${escapeHtml(tr(p.intro))}</p>` : '',
+      hasItems(p.location) ? `<h2>${escapeHtml(t('project.location'))}</h2><ul class="check-list">${listHtml(p.location)}</ul>` : ''
+    )}
 
-    ${p.units && p.units.length ? `
+    ${hasItems(p.units) ? `
     <section class="section-tight section-white" id="units">
       <div class="container">
         <h2>${escapeHtml(t('project.units'))}</h2>
@@ -110,20 +120,12 @@ function projectPageHtml(p) {
       </div>
     </section>` : ''}
 
-    <section class="section-tight">
-      <div class="container two-col">
-        <div>
-          <h2>${escapeHtml(t('project.common'))}</h2>
-          <ul class="check-list">${listHtml(p.commonAreas)}</ul>
-        </div>
-        <div>
-          <h2>${escapeHtml(t('project.included'))}</h2>
-          <ul class="check-list">${listHtml(p.included)}</ul>
-        </div>
-      </div>
-    </section>
+    ${twoColHtml(
+      hasItems(p.commonAreas) ? `<h2>${escapeHtml(t('project.common'))}</h2><ul class="check-list">${listHtml(p.commonAreas)}</ul>` : '',
+      hasItems(p.included) ? `<h2>${escapeHtml(t('project.included'))}</h2><ul class="check-list">${listHtml(p.included)}</ul>` : ''
+    )}
 
-    ${p.specs && p.specs.length ? `
+    ${hasItems(p.specs) ? `
     <section class="section-tight">
       <div class="container">
         <h2>${escapeHtml(t('project.specs'))}</h2>
@@ -133,8 +135,8 @@ function projectPageHtml(p) {
 
     <section class="cta-band">
       <div class="container">
-        <h2>${escapeHtml(t('project.cta.title'))}</h2>
-        <p>${escapeHtml(t('project.cta.text'))}</p>
+        <h2>${escapeHtml(t(sold ? 'project.sold.title' : 'project.cta.title'))}</h2>
+        <p>${escapeHtml(t(sold ? 'project.sold.text' : 'project.cta.text'))}</p>
         <a href="contact.html?project=${encodeURIComponent(p.id)}" class="btn btn-gold">${escapeHtml(t('cta.btn'))}</a>
       </div>
     </section>`;

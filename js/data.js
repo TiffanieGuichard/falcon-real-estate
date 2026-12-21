@@ -10,10 +10,14 @@
 //  - status:      'renovation' (under renovation), 'completed',
 //                 'soldout', or null to hide the label
 //  - completion:  year the work finishes or finished, e.g. '2026'
+//  - renders:     true if the pictures are computer renders (the
+//                 page then says so); leave out for real photos
 //  - image:       main photo for the project card
 //  - summary:     one short line for the card
 //  - gallery:     photos for the project page; put the files in
 //                 img/projects/<id>/
+//  Only id, name, status and image are needed. Anything else can be
+//  left out, and that part of the page is simply not shown.
 //  - intro, location, commonAreas, included, specs: text for the
 //                 project page (lists can have any number of lines)
 //  - pricesConfirmed: false shows "Price on request" for every unit;
@@ -32,6 +36,7 @@ const projects = [
     area: { en: 'Piraeus', tr: 'Pire', el: 'Πειραιάς' },
     status: 'completed',
     completion: '2026',
+    renders: true,
     image: 'img/projects/etolikou-77/render-exterior.jpg',
     summary: {
       en: '9 one-bedroom apartments',
@@ -111,6 +116,113 @@ const projects = [
       en: 'Sizes in m². The total area includes a private storage room (3.75 m²) and a share of the common areas (23.09 m²).',
       tr: 'Ölçüler m² cinsindendir. Toplam alana özel depo (3,75 m²) ve ortak alan payı (23,09 m²) dahildir.',
       el: 'Τα εμβαδά σε τ.μ. Το συνολικό εμβαδό περιλαμβάνει ιδιωτική αποθήκη (3,75 τ.μ.) και ποσοστό κοινόχρηστων χώρων (23,09 τ.μ.).',
+    },
+  },
+  {
+    // To confirm with Kerim: area (neighbourhood), year, number of
+    // apartments. The user wrote 'Askilipiou'; the usual spelling is
+    // Asklipiou (Ασκληπιού).
+    id: 'asklipiou-46',
+    name: { en: 'Asklipiou 46', tr: 'Asklipiou 46', el: 'Ασκληπιού 46' },
+    status: 'soldout',
+    image: 'img/projects/asklipiou-46/01-living-kitchen.jpg',
+    gallery: [
+      { src: 'img/projects/asklipiou-46/01-living-kitchen.jpg', alt: { en: 'Living room and kitchen', tr: 'Salon ve mutfak', el: 'Σαλόνι και κουζίνα' } },
+      { src: 'img/projects/asklipiou-46/02-living-dining.jpg', alt: { en: 'Living and dining area', tr: 'Salon ve yemek alanı', el: 'Σαλόνι και τραπεζαρία' } },
+      { src: 'img/projects/asklipiou-46/03-dining-kitchen.jpg', alt: { en: 'Dining area and kitchen', tr: 'Yemek alanı ve mutfak', el: 'Τραπεζαρία και κουζίνα' } },
+      { src: 'img/projects/asklipiou-46/04-living-entrance.jpg', alt: { en: 'Living room', tr: 'Salon', el: 'Σαλόνι' } },
+      { src: 'img/projects/asklipiou-46/05-bedroom-1.jpg', alt: { en: 'Bedroom', tr: 'Yatak odası', el: 'Υπνοδωμάτιο' } },
+      { src: 'img/projects/asklipiou-46/06-bedroom-1-ensuite.jpg', alt: { en: 'Bedroom', tr: 'Yatak odası', el: 'Υπνοδωμάτιο' } },
+      { src: 'img/projects/asklipiou-46/07-bedroom-2.jpg', alt: { en: 'Bedroom', tr: 'Yatak odası', el: 'Υπνοδωμάτιο' } },
+      { src: 'img/projects/asklipiou-46/08-bedroom-2-wardrobe.jpg', alt: { en: 'Bedroom', tr: 'Yatak odası', el: 'Υπνοδωμάτιο' } },
+      { src: 'img/projects/asklipiou-46/09-bathroom.jpg', alt: { en: 'Bathroom', tr: 'Banyo', el: 'Μπάνιο' } },
+      { src: 'img/projects/asklipiou-46/10-wc.jpg', alt: { en: 'Guest WC', tr: 'Misafir WC', el: 'WC' } },
+      { src: 'img/projects/asklipiou-46/11-hallway.jpg', alt: { en: 'Hallway', tr: 'Koridor', el: 'Διάδρομος' } },
+      { src: 'img/projects/asklipiou-46/12-balcony.jpg', alt: { en: 'Balcony', tr: 'Balkon', el: 'Μπαλκόνι' } },
+      { src: 'img/projects/asklipiou-46/13-balcony-trees.jpg', alt: { en: 'Balcony', tr: 'Balkon', el: 'Μπαλκόνι' } },
+    ],
+    intro: {
+      en: 'An apartment renovated by Falcon and sold fully furnished. The project is complete and sold out.',
+      tr: 'Falcon tarafından yenilenen ve tam eşyalı olarak satılan bir daire. Proje tamamlandı ve tümü satıldı.',
+      el: 'Διαμέρισμα που ανακαίνισε η Falcon και πουλήθηκε πλήρως επιπλωμένο. Το έργο έχει ολοκληρωθεί και έχει πουληθεί.',
+    },
+  },
+  {
+    // To confirm with Kerim: Greek spelling of the name, area, year,
+    // number of apartments.
+    id: 'gazias-1',
+    name: { en: 'Gazias 1', tr: 'Gazias 1', el: 'Gazias 1' },
+    status: 'soldout',
+    image: 'img/projects/gazias-1/01-living-dining.jpg',
+    gallery: [
+      { src: 'img/projects/gazias-1/01-living-dining.jpg', alt: { en: 'Living and dining area', tr: 'Salon ve yemek alanı', el: 'Σαλόνι και τραπεζαρία' } },
+      { src: 'img/projects/gazias-1/02-living-room.jpg', alt: { en: 'Living room', tr: 'Salon', el: 'Σαλόνι' } },
+      { src: 'img/projects/gazias-1/03-living-tv.jpg', alt: { en: 'Living room', tr: 'Salon', el: 'Σαλόνι' } },
+      { src: 'img/projects/gazias-1/04-kitchen.jpg', alt: { en: 'Kitchen', tr: 'Mutfak', el: 'Κουζίνα' } },
+      { src: 'img/projects/gazias-1/05-kitchen-dining.jpg', alt: { en: 'Dining area and kitchen', tr: 'Yemek alanı ve mutfak', el: 'Τραπεζαρία και κουζίνα' } },
+      { src: 'img/projects/gazias-1/06-kitchen-fridge.jpg', alt: { en: 'Kitchen', tr: 'Mutfak', el: 'Κουζίνα' } },
+      { src: 'img/projects/gazias-1/07-bedroom-1.jpg', alt: { en: 'Bedroom', tr: 'Yatak odası', el: 'Υπνοδωμάτιο' } },
+      { src: 'img/projects/gazias-1/08-bedroom-1-front.jpg', alt: { en: 'Bedroom', tr: 'Yatak odası', el: 'Υπνοδωμάτιο' } },
+      { src: 'img/projects/gazias-1/09-bedroom-2.jpg', alt: { en: 'Bedroom', tr: 'Yatak odası', el: 'Υπνοδωμάτιο' } },
+      { src: 'img/projects/gazias-1/10-bathroom.jpg', alt: { en: 'Bathroom', tr: 'Banyo', el: 'Μπάνιο' } },
+      { src: 'img/projects/gazias-1/11-shower-laundry.jpg', alt: { en: 'Bathroom', tr: 'Banyo', el: 'Μπάνιο' } },
+      { src: 'img/projects/gazias-1/12-balcony-lounge.jpg', alt: { en: 'Balcony', tr: 'Balkon', el: 'Μπαλκόνι' } },
+      { src: 'img/projects/gazias-1/13-balcony-dining.jpg', alt: { en: 'Balcony', tr: 'Balkon', el: 'Μπαλκόνι' } },
+    ],
+    intro: {
+      en: 'An apartment renovated by Falcon and sold fully furnished. The project is complete and sold out.',
+      tr: 'Falcon tarafından yenilenen ve tam eşyalı olarak satılan bir daire. Proje tamamlandı ve tümü satıldı.',
+      el: 'Διαμέρισμα που ανακαίνισε η Falcon και πουλήθηκε πλήρως επιπλωμένο. Το έργο έχει ολοκληρωθεί και έχει πουληθεί.',
+    },
+  },
+  {
+    // Area from the photo album name ('Athens - Koukaki').
+    // To confirm with Kerim: year, number of apartments.
+    id: 'aglavrou',
+    name: { en: 'Aglavrou', tr: 'Aglavrou', el: 'Αγλαύρου' },
+    area: { en: 'Koukaki, Athens', tr: 'Koukaki, Atina', el: 'Κουκάκι, Αθήνα' },
+    status: 'soldout',
+    image: 'img/projects/aglavrou/living-room.jpg',
+    gallery: [
+      { src: 'img/projects/aglavrou/living-room.jpg', alt: { en: 'Living room', tr: 'Salon', el: 'Σαλόνι' } },
+      { src: 'img/projects/aglavrou/kitchen-dining.jpg', alt: { en: 'Dining area and kitchen', tr: 'Yemek alanı ve mutfak', el: 'Τραπεζαρία και κουζίνα' } },
+      { src: 'img/projects/aglavrou/living-tv.jpg', alt: { en: 'Living room', tr: 'Salon', el: 'Σαλόνι' } },
+      { src: 'img/projects/aglavrou/bedroom-1.jpg', alt: { en: 'Bedroom', tr: 'Yatak odası', el: 'Υπνοδωμάτιο' } },
+      { src: 'img/projects/aglavrou/bedroom-2.jpg', alt: { en: 'Bedroom', tr: 'Yatak odası', el: 'Υπνοδωμάτιο' } },
+      { src: 'img/projects/aglavrou/balcony.jpg', alt: { en: 'Balcony', tr: 'Balkon', el: 'Μπαλκόνι' } },
+      { src: 'img/projects/aglavrou/balcony-street.jpg', alt: { en: 'Balcony', tr: 'Balkon', el: 'Μπαλκόνι' } },
+    ],
+    intro: {
+      en: 'A Falcon renovation in Koukaki, Athens. The project is complete and sold out.',
+      tr: "Atina'nın Koukaki semtinde bir Falcon renovasyonu. Proje tamamlandı ve tümü satıldı.",
+      el: 'Ανακαίνιση της Falcon στο Κουκάκι, στην Αθήνα. Το έργο έχει ολοκληρωθεί και έχει πουληθεί.',
+    },
+  },
+  {
+    // To confirm with Kerim: is 'Victoria' the project name or the area
+    // (Victoria / Βικτώρια, Athens)? Street, year, number of apartments.
+    id: 'victoria',
+    name: { en: 'Victoria', tr: 'Victoria', el: 'Βικτώρια' },
+    status: 'soldout',
+    image: 'img/projects/victoria/01-living-room.jpg',
+    gallery: [
+      { src: 'img/projects/victoria/01-living-room.jpg', alt: { en: 'Living room', tr: 'Salon', el: 'Σαλόνι' } },
+      { src: 'img/projects/victoria/02-living-dining.jpg', alt: { en: 'Living and dining area', tr: 'Salon ve yemek alanı', el: 'Σαλόνι και τραπεζαρία' } },
+      { src: 'img/projects/victoria/03-living-room.jpg', alt: { en: 'Living room', tr: 'Salon', el: 'Σαλόνι' } },
+      { src: 'img/projects/victoria/04-living-balcony-door.jpg', alt: { en: 'Living room', tr: 'Salon', el: 'Σαλόνι' } },
+      { src: 'img/projects/victoria/05-kitchen.jpg', alt: { en: 'Kitchen', tr: 'Mutfak', el: 'Κουζίνα' } },
+      { src: 'img/projects/victoria/06-bedroom-1.jpg', alt: { en: 'Bedroom', tr: 'Yatak odası', el: 'Υπνοδωμάτιο' } },
+      { src: 'img/projects/victoria/07-bedroom-2.jpg', alt: { en: 'Bedroom', tr: 'Yatak odası', el: 'Υπνοδωμάτιο' } },
+      { src: 'img/projects/victoria/08-bedroom-2-wardrobe.jpg', alt: { en: 'Bedroom', tr: 'Yatak odası', el: 'Υπνοδωμάτιο' } },
+      { src: 'img/projects/victoria/09-bathroom.jpg', alt: { en: 'Bathroom', tr: 'Banyo', el: 'Μπάνιο' } },
+      { src: 'img/projects/victoria/10-hallway.jpg', alt: { en: 'Hallway', tr: 'Koridor', el: 'Διάδρομος' } },
+      { src: 'img/projects/victoria/11-entrance.jpg', alt: { en: 'Entrance hall', tr: 'Giriş holü', el: 'Χολ εισόδου' } },
+      { src: 'img/projects/victoria/12-balcony.jpg', alt: { en: 'Balcony', tr: 'Balkon', el: 'Μπαλκόνι' } },
+    ],
+    intro: {
+      en: 'An apartment renovated by Falcon. The project is complete and sold out.',
+      tr: 'Falcon tarafından yenilenen bir daire. Proje tamamlandı ve tümü satıldı.',
+      el: 'Διαμέρισμα που ανακαίνισε η Falcon. Το έργο έχει ολοκληρωθεί και έχει πουληθεί.',
     },
   },
 ];

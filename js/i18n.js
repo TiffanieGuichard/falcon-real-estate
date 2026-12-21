@@ -65,6 +65,9 @@ const I18N = {
 
     'project.back': 'All projects',
     'project.renders': 'All images are architectural renders.',
+    'project.photos': 'Photos of the finished renovation.',
+    'project.sold.title': 'Looking for a similar home?',
+    'project.sold.text': 'This project is sold out. Contact us to hear about our current and upcoming projects.',
     'project.about': 'About the project',
     'project.location': 'Location',
     'project.units': 'Apartments',
@@ -217,6 +220,9 @@ const I18N = {
 
     'project.back': 'Tüm projeler',
     'project.renders': 'Tüm görseller mimari görselleştirmedir.',
+    'project.photos': 'Tamamlanan renovasyonun fotoğrafları.',
+    'project.sold.title': 'Benzer bir ev mi arıyorsunuz?',
+    'project.sold.text': 'Bu projenin tüm daireleri satıldı. Güncel ve yakında başlayacak projelerimiz için bize ulaşın.',
     'project.about': 'Proje hakkında',
     'project.location': 'Konum',
     'project.units': 'Daireler',
@@ -369,6 +375,9 @@ const I18N = {
 
     'project.back': 'Όλα τα έργα',
     'project.renders': 'Όλες οι εικόνες είναι αρχιτεκτονικές απεικονίσεις.',
+    'project.photos': 'Φωτογραφίες της ολοκληρωμένης ανακαίνισης.',
+    'project.sold.title': 'Ψάχνετε κάτι παρόμοιο;',
+    'project.sold.text': 'Αυτό το έργο έχει πουληθεί. Επικοινωνήστε μαζί μας για τα τρέχοντα και τα επόμενα έργα μας.',
     'project.about': 'Σχετικά με το έργο',
     'project.location': 'Τοποθεσία',
     'project.units': 'Διαμερίσματα',

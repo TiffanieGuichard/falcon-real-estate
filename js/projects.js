@@ -6,6 +6,11 @@ function projectCardHtml(p) {
   const status = p.status
     ? `<span class="badge badge-${p.status}">${escapeHtml(t('status.' + p.status))}</span>`
     : '';
+  // Summary and year are optional: show only the parts that exist.
+  const meta = [
+    p.summary ? tr(p.summary) : '',
+    p.completion ? t('card.completion') + ' ' + p.completion : '',
+  ].filter(Boolean).join(' · ');
   return `
     <article class="project-card">
       <a class="card-link" href="project.html?id=${encodeURIComponent(p.id)}">
@@ -14,9 +19,9 @@ function projectCardHtml(p) {
           ${status}
         </div>
         <div class="card-body">
-          <p class="card-location">${escapeHtml(tr(p.area))}</p>
+          ${p.area ? `<p class="card-location">${escapeHtml(tr(p.area))}</p>` : ''}
           <h2 class="card-title">${name}</h2>
-          <p class="card-meta">${escapeHtml(tr(p.summary))} · ${escapeHtml(t('card.completion'))} ${p.completion}</p>
+          ${meta ? `<p class="card-meta">${escapeHtml(meta)}</p>` : ''}
           <span class="card-more">${escapeHtml(t('card.view'))} →</span>
         </div>
       </a>
