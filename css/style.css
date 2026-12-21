@@ -122,21 +122,8 @@ h3 { font-size: 1.5rem; }
   justify-content: space-between;
   gap: 2rem;
 }
-.logo { text-decoration: none; display: flex; flex-direction: column; line-height: 1; }
-.logo-mark {
-  font-family: 'Cormorant Garamond', Georgia, serif;
-  font-size: 1.9rem;
-  font-weight: 600;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-}
-.logo-sub {
-  font-size: 0.62rem;
-  letter-spacing: 0.42em;
-  text-transform: uppercase;
-  color: var(--gold);
-  margin-top: 0.3rem;
-}
+.logo { display: block; line-height: 0; }
+.logo img { display: block; height: 62px; width: auto; }
 
 #main-nav { display: flex; align-items: center; gap: 2.5rem; }
 #main-nav ul { list-style: none; display: flex; gap: 2rem; }
@@ -501,7 +488,8 @@ h3 { font-size: 1.5rem; }
 /* ---------- Footer ---------- */
 .site-footer { background: var(--navy); color: rgba(255, 255, 255, 0.72); padding-top: 4rem; font-size: 0.95rem; }
 .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 3rem; padding-bottom: 3rem; }
-.site-footer .logo { color: var(--white); margin-bottom: 1rem; }
+.site-footer .logo { margin-bottom: 1.25rem; }
+.site-footer .logo img { height: 64px; }
 .site-footer h4 {
   color: var(--white);
   font-size: 0.75rem;
@@ -520,6 +508,7 @@ h3 { font-size: 1.5rem; }
   font-size: 0.82rem;
   color: rgba(255, 255, 255, 0.5);
 }
+.footer-legal { margin-top: 0.4rem; font-size: 0.76rem; }
 
 /* ---------- WhatsApp button ---------- */
 .whatsapp-float {
@@ -616,7 +605,7 @@ h3 { font-size: 1.5rem; }
 /* ---------- Mobile ---------- */
 @media (max-width: 860px) {
   :root { --header-h: 66px; }
-  .logo-mark { font-size: 1.6rem; }
+  .logo img { height: 52px; }
   .hamburger { display: block; }
 
   #main-nav {

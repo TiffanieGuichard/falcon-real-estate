@@ -1,2 +1,6 @@
 .DS_Store
 .idea/
+
+# Private: project notes and Kerim's documents (repo will be public)
+CLAUDE.md
+_source/
