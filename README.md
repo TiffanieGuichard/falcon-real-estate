@@ -12,6 +12,7 @@ Plain HTML, CSS and JavaScript. No build step. Open `index.html` in a browser to
 |------|------|
 | `index.html` | Home |
 | `projects.html` | All Falcon projects, each with its status |
+| `project.html?id=<id>` | One project: photos, location, apartments table, shared spaces, specifications |
 | `visa.html` | Golden Visa (Greece) and citizenship by investment (Turkey) |
 | `about.html` | About |
 | `contact.html` | Contact form and details |
@@ -19,7 +20,7 @@ Plain HTML, CSS and JavaScript. No build step. Open `index.html` in a browser to
 ## Common edits
 
 - **Contact details and contact form:** `js/config.js`. Fill in phone, WhatsApp, email, address and the Formspree form ID. Anything left empty is hidden on the site.
-- **Add or change a project:** `js/data.js`. Copy an existing block and put its photos in `img/projects/<id>/`. `status` is `'renovation'`, `'completed'`, `'soldout'`, or `null` to hide the label.
+- **Add or change a project:** `js/data.js`. Copy an existing block and put its photos in `img/projects/<id>/`. `status` is `'renovation'`, `'completed'`, `'soldout'`, or `null` to hide the label. The project page is built from the same block; prices only show once `pricesConfirmed` is `true`.
 - **Text in all languages (English, Turkish, Greek):** `js/i18n.js`. The English text also appears in the HTML files, so update both.
 - **Colors and fonts:** the variables at the top of `css/style.css`.
 

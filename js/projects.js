@@ -1,12 +1,6 @@
 // Project cards on the Projects page (#project-list).
 // The projects themselves are in js/data.js.
 
-function escapeHtml(text) {
-  const div = document.createElement('div');
-  div.textContent = text;
-  return div.innerHTML;
-}
-
 function projectCardHtml(p) {
   const name = escapeHtml(tr(p.name));
   const status = p.status

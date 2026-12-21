@@ -32,6 +32,13 @@ function tr(value) {
   return value;
 }
 
+// Make text safe to put inside HTML (stops "<" etc. breaking the page).
+function escapeHtml(text) {
+  const div = document.createElement('div');
+  div.textContent = text;
+  return div.innerHTML;
+}
+
 function applyLanguage() {
   const lang = currentLang();
   document.documentElement.lang = lang;
@@ -109,14 +116,18 @@ function setupContactForm() {
     status.className = 'form-status ' + kind;
   };
 
-  // Pre-fill the message when coming from a project ("Ask about this project").
-  const projectId = new URLSearchParams(location.search).get('project');
+  // Pre-fill the message when coming from a project ("Ask about this project"),
+  // or from one apartment in its table (?project=etolikou-77&unit=G1).
+  const params = new URLSearchParams(location.search);
+  const projectId = params.get('project');
   if (projectId && typeof projects !== 'undefined') {
     const p = projects.find(x => x.id === projectId);
     if (p) {
-      form.querySelector('[name="Project"]').value = p.name.en + ' (' + p.id + ')';
+      const unit = (p.units || []).find(u => u.unit === params.get('unit'));
+      const unitText = unit ? ', ' + t('form.unit') + ' ' + unit.unit : '';
+      form.querySelector('[name="Project"]').value = p.name.en + (unit ? ', unit ' + unit.unit : '') + ' (' + p.id + ')';
       const message = form.querySelector('#message');
-      if (!message.value) message.value = t('form.projectPrefix') + ' ' + tr(p.name) + '\n\n';
+      if (!message.value) message.value = t('form.projectPrefix') + ' ' + tr(p.name) + unitText + '\n\n';
     }
   }
 
@@ -165,7 +176,8 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // Highlight the current page in the menu
-  const page = location.pathname.split('/').pop() || 'index.html';
+  let page = location.pathname.split('/').pop() || 'index.html';
+  if (page === 'project.html') page = 'projects.html'; // one project counts as "Projects"
   document.querySelectorAll('#main-nav a').forEach(a => {
     if (a.getAttribute('href') === page) a.setAttribute('aria-current', 'page');
   });
