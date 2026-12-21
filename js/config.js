@@ -11,7 +11,7 @@ const SITE = {
   whatsapp: '+30 6943 149520',
 
   // Email address, e.g. 'info@falconrealestate.com'
-  email: '', // hidden until Kerim chooses an address
+  email: 'kerim_mk@hotmail.com', // for now; switch to an @falconre.gr address later
 
   // Office address, e.g. 'Ermou 10, Athens 105 63, Greece'
   address: 'Terpandrou 1, Athens 117 43, Greece',

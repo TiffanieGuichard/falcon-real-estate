@@ -399,6 +399,9 @@ h3 { font-size: 1.5rem; }
 
 /* ---------- Golden Visa page ---------- */
 .visa-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem; }
+.visa-grid-3 { grid-template-columns: repeat(3, 1fr); }
+.visa-grid-3 .visa-card h2 { font-size: 1.6rem; }
+@media (max-width: 1000px) { .visa-grid-3 { grid-template-columns: 1fr; } }
 .visa-card {
   background: var(--white);
   padding: 2.75rem;
