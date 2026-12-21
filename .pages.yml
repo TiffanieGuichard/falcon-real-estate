@@ -1,0 +1,193 @@
+# Pages CMS settings: the forms Kerim uses at app.pagescms.org
+# to add and edit projects. Each project is one file in
+# content/projects/. After a save, GitHub rebuilds js/data.js
+# by itself (.github/workflows/build-data.yml).
+# Field guide: content/README.md
+
+media:
+  input: img/projects
+  output: /img/projects
+
+content:
+  - name: projects
+    label: Projects
+    type: collection
+    path: content/projects
+    format: json
+    filename: '{fields.id}.json'
+    view:
+      fields: [ id, status, order ]
+      default: { sort: order, order: asc }
+    fields:
+      - name: id
+        label: "Short name for the web address"
+        type: string
+        required: true
+        description: "Lowercase letters, numbers and dashes only, e.g. aglavrou-12. It becomes project.html?id=aglavrou-12. Do not change it later."
+        pattern: "^[a-z0-9-]+$"
+      - name: published
+        label: "Show on the website"
+        type: boolean
+        default: true
+      - name: order
+        label: "Position in the list"
+        type: number
+        default: 100
+        description: "Smaller numbers come first. Sold-out projects are always shown after the others."
+      - name: name
+        label: "Project name"
+        type: object
+        description: "Usually the street and number, e.g. Etolikou 77"
+        fields:
+          - { name: en, label: English, type: string, required: true }
+          - { name: el, label: Greek, type: string }
+          - { name: tr, label: Turkish, type: string }
+      - name: area
+        label: "Area"
+        type: object
+        description: "e.g. Koukaki, Athens"
+        fields:
+          - { name: en, label: English, type: string }
+          - { name: el, label: Greek, type: string }
+          - { name: tr, label: Turkish, type: string }
+      - name: status
+        label: Status
+        type: select
+        required: true
+        options:
+          values:
+            - { value: renovation, label: "Under renovation" }
+            - { value: completed, label: "Completed (for sale)" }
+            - { value: soldout, label: "Sold out" }
+      - name: completion
+        label: "Year finished (or expected)"
+        type: string
+        description: "e.g. 2026"
+      - name: image
+        label: "Main photo (for the project card)"
+        type: image
+        description: "If empty, the first gallery photo is used."
+      - name: summary
+        label: "One-line summary for the card"
+        type: object
+        description: "e.g. 9 one-bedroom apartments"
+        fields:
+          - { name: en, label: English, type: string }
+          - { name: el, label: Greek, type: string }
+          - { name: tr, label: Turkish, type: string }
+      - name: renders
+        label: "The pictures are computer renders (not photos)"
+        type: boolean
+        default: false
+      - name: gallery
+        label: Photos
+        type: object
+        list: true
+        description: "JPG photos. They are made smaller automatically after you save."
+        fields:
+          - { name: src, label: Photo, type: image, required: true }
+          - name: alt
+            label: "What the photo shows"
+            type: object
+            description: "e.g. Living room"
+            fields:
+              - { name: en, label: English, type: string }
+              - { name: el, label: Greek, type: string }
+              - { name: tr, label: Turkish, type: string }
+      - name: videos
+        label: "YouTube videos"
+        type: object
+        list: true
+        fields:
+          - name: youtube
+            label: "YouTube link"
+            type: string
+            required: true
+            description: "Paste the video link, e.g. https://youtube.com/shorts/AJryoC7JIyQ"
+          - name: thumb
+            label: "Still picture shown before play"
+            type: image
+            description: "A screenshot of the video. If empty, the main photo is used."
+      - name: intro
+        label: "About the project"
+        type: object
+        description: "A few sentences for the project page"
+        fields:
+          - { name: en, label: English, type: text }
+          - { name: el, label: Greek, type: text }
+          - { name: tr, label: Turkish, type: text }
+      - name: location
+        label: "Location highlights"
+        type: object
+        list: true
+        description: "One line each, e.g. 5 minutes from the metro"
+        fields:
+          - { name: en, label: English, type: string }
+          - { name: el, label: Greek, type: string }
+          - { name: tr, label: Turkish, type: string }
+      - name: commonAreas
+        label: "Shared spaces"
+        type: object
+        list: true
+        description: "One line each, e.g. Roof terrace with BBQ"
+        fields:
+          - { name: en, label: English, type: string }
+          - { name: el, label: Greek, type: string }
+          - { name: tr, label: Turkish, type: string }
+      - name: included
+        label: "Included in the sale"
+        type: object
+        list: true
+        description: "One line each, e.g. Furniture and appliances"
+        fields:
+          - { name: en, label: English, type: string }
+          - { name: el, label: Greek, type: string }
+          - { name: tr, label: Turkish, type: string }
+      - name: specs
+        label: "Technical specifications"
+        type: object
+        list: true
+        description: "One line each"
+        fields:
+          - { name: en, label: English, type: string }
+          - { name: el, label: Greek, type: string }
+          - { name: tr, label: Turkish, type: string }
+      - name: goldenVisa
+        label: "Show \"Golden Visa eligible (€250,000 route)\""
+        type: boolean
+        default: false
+        description: "Only tick this when the lawyer has confirmed it for this project."
+      - name: pricesConfirmed
+        label: "Show the prices"
+        type: boolean
+        default: false
+        description: "If not ticked, every apartment shows \"Price on request\"."
+      - name: units
+        label: Apartments
+        type: object
+        list: true
+        fields:
+          - { name: unit, label: "Apartment (e.g. A1)", type: string, required: true }
+          - { name: floor, label: "Floor (0 = ground floor)", type: number, required: true }
+          - { name: bedrooms, label: Bedrooms, type: number }
+          - { name: bathrooms, label: Bathrooms, type: number }
+          - { name: indoor, label: "Indoor m²", type: number }
+          - { name: veranda, label: "Covered veranda m²", type: number }
+          - { name: total, label: "Total m²", type: number }
+          - { name: price, label: "Price in € (empty = on request)", type: number }
+          - name: status
+            label: Status
+            type: select
+            options:
+              values:
+                - { value: available, label: Available }
+                - { value: reserved, label: Reserved }
+                - { value: sold, label: Sold }
+      - name: unitsNote
+        label: "Note under the apartments table"
+        type: object
+        description: "e.g. what the total area includes"
+        fields:
+          - { name: en, label: English, type: text }
+          - { name: el, label: Greek, type: text }
+          - { name: tr, label: Turkish, type: text }

@@ -1,0 +1,27 @@
+{
+  "order": 80,
+  "id": "kallithea-1",
+  "name": {
+    "en": "Apartment in Kallithea",
+    "tr": "Kallithea'da daire",
+    "el": "Διαμέρισμα στην Καλλιθέα"
+  },
+  "area": {
+    "en": "Kallithea, Athens",
+    "tr": "Kallithea, Atina",
+    "el": "Καλλιθέα, Αθήνα"
+  },
+  "status": "soldout",
+  "image": "img/projects/kallithea-1/video-2dhsR0HNrTo.jpg",
+  "videos": [
+    {
+      "youtube": "2dhsR0HNrTo",
+      "thumb": "img/projects/kallithea-1/video-2dhsR0HNrTo.jpg"
+    }
+  ],
+  "intro": {
+    "en": "A Golden Visa property delivered by Falcon. The project is complete and sold.",
+    "tr": "Falcon tarafından teslim edilen bir Golden Visa mülkü. Proje tamamlandı ve satıldı.",
+    "el": "Ακίνητο Golden Visa που παρέδωσε η Falcon. Το έργο έχει ολοκληρωθεί και έχει πουληθεί."
+  }
+}

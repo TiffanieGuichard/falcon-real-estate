@@ -1,0 +1,60 @@
+# Runs on GitHub after every change to a project (for example a save
+# in Pages CMS). It:
+#   1. makes new photos smaller and removes their hidden data
+#      (camera details, GPS location), and
+#   2. rebuilds js/data.js from content/projects/.
+# Then it saves the result back to the repository. Free on GitHub.
+
+name: Update projects
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'content/**'
+      - 'img/projects/**'
+      - 'scripts/build-data.js'
+      - '.github/workflows/build-data.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Make large photos smaller and remove their hidden data
+        shell: bash
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq imagemagick > /dev/null
+          find img/projects -type f \( -iname '*.jpg' -o -iname '*.jpeg' -o -iname '*.png' \) | while read -r f; do
+            size=$(identify -format '%w %h' "${f}[0]")
+            w=${size% *}; h=${size#* }
+            exif=$(identify -format '%[EXIF:*]' "${f}[0]" 2>/dev/null | head -c 1)
+            if [ "$w" -gt 1600 ] || [ "$h" -gt 1600 ] || [ -n "$exif" ]; then
+              echo "Resizing $f ($w x $h)"
+              mogrify -auto-orient -resize '1400x1400>' -strip -quality 78 -interlace Plane "$f"
+            fi
+          done
+
+      - name: Rebuild js/data.js
+        run: node scripts/build-data.js
+
+      - name: Save the changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add js/data.js img/projects
+          if git diff --cached --quiet; then
+            echo "Nothing to update."
+          else
+            git commit -m "Update projects (automatic)"
+            git push
+          fi

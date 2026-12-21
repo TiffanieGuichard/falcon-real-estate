@@ -1,0 +1,122 @@
+{
+  "order": 20,
+  "id": "asklipiou-46",
+  "name": {
+    "en": "Asklipiou 46",
+    "tr": "Asklipiou 46",
+    "el": "Ασκληπιού 46"
+  },
+  "status": "soldout",
+  "image": "img/projects/asklipiou-46/01-living-kitchen.jpg",
+  "gallery": [
+    {
+      "src": "img/projects/asklipiou-46/01-living-kitchen.jpg",
+      "alt": {
+        "en": "Living room and kitchen",
+        "tr": "Salon ve mutfak",
+        "el": "Σαλόνι και κουζίνα"
+      }
+    },
+    {
+      "src": "img/projects/asklipiou-46/02-living-dining.jpg",
+      "alt": {
+        "en": "Living and dining area",
+        "tr": "Salon ve yemek alanı",
+        "el": "Σαλόνι και τραπεζαρία"
+      }
+    },
+    {
+      "src": "img/projects/asklipiou-46/03-dining-kitchen.jpg",
+      "alt": {
+        "en": "Dining area and kitchen",
+        "tr": "Yemek alanı ve mutfak",
+        "el": "Τραπεζαρία και κουζίνα"
+      }
+    },
+    {
+      "src": "img/projects/asklipiou-46/04-living-entrance.jpg",
+      "alt": {
+        "en": "Living room",
+        "tr": "Salon",
+        "el": "Σαλόνι"
+      }
+    },
+    {
+      "src": "img/projects/asklipiou-46/05-bedroom-1.jpg",
+      "alt": {
+        "en": "Bedroom",
+        "tr": "Yatak odası",
+        "el": "Υπνοδωμάτιο"
+      }
+    },
+    {
+      "src": "img/projects/asklipiou-46/06-bedroom-1-ensuite.jpg",
+      "alt": {
+        "en": "Bedroom",
+        "tr": "Yatak odası",
+        "el": "Υπνοδωμάτιο"
+      }
+    },
+    {
+      "src": "img/projects/asklipiou-46/07-bedroom-2.jpg",
+      "alt": {
+        "en": "Bedroom",
+        "tr": "Yatak odası",
+        "el": "Υπνοδωμάτιο"
+      }
+    },
+    {
+      "src": "img/projects/asklipiou-46/08-bedroom-2-wardrobe.jpg",
+      "alt": {
+        "en": "Bedroom",
+        "tr": "Yatak odası",
+        "el": "Υπνοδωμάτιο"
+      }
+    },
+    {
+      "src": "img/projects/asklipiou-46/09-bathroom.jpg",
+      "alt": {
+        "en": "Bathroom",
+        "tr": "Banyo",
+        "el": "Μπάνιο"
+      }
+    },
+    {
+      "src": "img/projects/asklipiou-46/10-wc.jpg",
+      "alt": {
+        "en": "Guest WC",
+        "tr": "Misafir WC",
+        "el": "WC"
+      }
+    },
+    {
+      "src": "img/projects/asklipiou-46/11-hallway.jpg",
+      "alt": {
+        "en": "Hallway",
+        "tr": "Koridor",
+        "el": "Διάδρομος"
+      }
+    },
+    {
+      "src": "img/projects/asklipiou-46/12-balcony.jpg",
+      "alt": {
+        "en": "Balcony",
+        "tr": "Balkon",
+        "el": "Μπαλκόνι"
+      }
+    },
+    {
+      "src": "img/projects/asklipiou-46/13-balcony-trees.jpg",
+      "alt": {
+        "en": "Balcony",
+        "tr": "Balkon",
+        "el": "Μπαλκόνι"
+      }
+    }
+  ],
+  "intro": {
+    "en": "An apartment renovated by Falcon and sold fully furnished. The project is complete and sold out.",
+    "tr": "Falcon tarafından yenilenen ve tam eşyalı olarak satılan bir daire. Proje tamamlandı ve tümü satıldı.",
+    "el": "Διαμέρισμα που ανακαίνισε η Falcon και πουλήθηκε πλήρως επιπλωμένο. Το έργο έχει ολοκληρωθεί και έχει πουληθεί."
+  }
+}

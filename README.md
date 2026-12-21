@@ -13,14 +13,15 @@ Plain HTML, CSS and JavaScript. No build step. Open `index.html` in a browser to
 | `index.html` | Home |
 | `projects.html` | All Falcon projects, each with its status |
 | `project.html?id=<id>` | One project: photos, location, apartments table, shared spaces, specifications |
-| `visa.html` | Golden Visa (Greece) and citizenship by investment (Turkey) |
+| `visa.html` | Greek Golden Visa (€250,000 route) |
 | `about.html` | About |
 | `contact.html` | Contact form and details |
+| `privacy.html` | Privacy policy |
 
 ## Common edits
 
 - **Contact details and contact form:** `js/config.js`. Fill in phone, WhatsApp, email, address and the Formspree form ID. Anything left empty is hidden on the site.
-- **Add or change a project:** `js/data.js`. Copy an existing block and put its photos in `img/projects/<id>/`. `status` is `'renovation'`, `'completed'`, `'soldout'`, or `null` to hide the label. The project page is built from the same block; prices only show once `pricesConfirmed` is `true`. Only `id`, `name`, `status` and `image` are required; any part you leave out (area, year, units, lists…) is simply not shown. Add `renders: true` when the pictures are computer renders, not photos. Resize photos to about 1400 px wide before adding them.
+- **Add or change a project:** see [content/README.md](content/README.md). Each project is a file in `content/projects/`; `js/data.js` is built from them (don't edit it by hand). After changing a project file by hand, run `node scripts/build-data.js`. On GitHub this runs by itself.
 - **Text in all languages (English, Turkish, Greek):** `js/i18n.js`. The English text also appears in the HTML files, so update both.
 - **Colors and fonts:** the variables at the top of `css/style.css`.
 
@@ -33,3 +34,16 @@ Visitors switch between EN, TR and EL in the menu, and the choice is remembered.
 1. Create a free account at https://formspree.io and make a new form.
 2. Copy the form ID (the part after `/f/`) into `formspreeId` in `js/config.js`.
 3. Send a test message from the live site and confirm it arrives.
+
+## Projects editor (Pages CMS)
+
+Kerim can add and edit projects from his phone at https://app.pagescms.org (free). Each save is a commit to `main`. The GitHub Action in `.github/workflows/build-data.yml` then shrinks new photos, removes their location data and rebuilds `js/data.js`.
+
+One-time setup (by the repo owner):
+
+1. Push the repository to GitHub.
+2. Sign in at https://app.pagescms.org with GitHub and install the Pages CMS GitHub App on this repository only.
+3. Open the repository in Pages CMS and check that *Projects* lists the projects.
+4. Under **Collaborators**, invite Kerim's email address. He signs in with that address and doesn't need a GitHub account.
+
+The form fields are set in `.pages.yml`.

@@ -1,0 +1,122 @@
+{
+  "order": 30,
+  "id": "gazias-1",
+  "name": {
+    "en": "Gazias 1",
+    "tr": "Gazias 1",
+    "el": "Gazias 1"
+  },
+  "status": "soldout",
+  "image": "img/projects/gazias-1/01-living-dining.jpg",
+  "gallery": [
+    {
+      "src": "img/projects/gazias-1/01-living-dining.jpg",
+      "alt": {
+        "en": "Living and dining area",
+        "tr": "Salon ve yemek alanı",
+        "el": "Σαλόνι και τραπεζαρία"
+      }
+    },
+    {
+      "src": "img/projects/gazias-1/02-living-room.jpg",
+      "alt": {
+        "en": "Living room",
+        "tr": "Salon",
+        "el": "Σαλόνι"
+      }
+    },
+    {
+      "src": "img/projects/gazias-1/03-living-tv.jpg",
+      "alt": {
+        "en": "Living room",
+        "tr": "Salon",
+        "el": "Σαλόνι"
+      }
+    },
+    {
+      "src": "img/projects/gazias-1/04-kitchen.jpg",
+      "alt": {
+        "en": "Kitchen",
+        "tr": "Mutfak",
+        "el": "Κουζίνα"
+      }
+    },
+    {
+      "src": "img/projects/gazias-1/05-kitchen-dining.jpg",
+      "alt": {
+        "en": "Dining area and kitchen",
+        "tr": "Yemek alanı ve mutfak",
+        "el": "Τραπεζαρία και κουζίνα"
+      }
+    },
+    {
+      "src": "img/projects/gazias-1/06-kitchen-fridge.jpg",
+      "alt": {
+        "en": "Kitchen",
+        "tr": "Mutfak",
+        "el": "Κουζίνα"
+      }
+    },
+    {
+      "src": "img/projects/gazias-1/07-bedroom-1.jpg",
+      "alt": {
+        "en": "Bedroom",
+        "tr": "Yatak odası",
+        "el": "Υπνοδωμάτιο"
+      }
+    },
+    {
+      "src": "img/projects/gazias-1/08-bedroom-1-front.jpg",
+      "alt": {
+        "en": "Bedroom",
+        "tr": "Yatak odası",
+        "el": "Υπνοδωμάτιο"
+      }
+    },
+    {
+      "src": "img/projects/gazias-1/09-bedroom-2.jpg",
+      "alt": {
+        "en": "Bedroom",
+        "tr": "Yatak odası",
+        "el": "Υπνοδωμάτιο"
+      }
+    },
+    {
+      "src": "img/projects/gazias-1/10-bathroom.jpg",
+      "alt": {
+        "en": "Bathroom",
+        "tr": "Banyo",
+        "el": "Μπάνιο"
+      }
+    },
+    {
+      "src": "img/projects/gazias-1/11-shower-laundry.jpg",
+      "alt": {
+        "en": "Bathroom",
+        "tr": "Banyo",
+        "el": "Μπάνιο"
+      }
+    },
+    {
+      "src": "img/projects/gazias-1/12-balcony-lounge.jpg",
+      "alt": {
+        "en": "Balcony",
+        "tr": "Balkon",
+        "el": "Μπαλκόνι"
+      }
+    },
+    {
+      "src": "img/projects/gazias-1/13-balcony-dining.jpg",
+      "alt": {
+        "en": "Balcony",
+        "tr": "Balkon",
+        "el": "Μπαλκόνι"
+      }
+    }
+  ],
+  "intro": {
+    "en": "An apartment renovated by Falcon and sold fully furnished. The project is complete and sold out.",
+    "tr": "Falcon tarafından yenilenen ve tam eşyalı olarak satılan bir daire. Proje tamamlandı ve tümü satıldı.",
+    "el": "Διαμέρισμα που ανακαίνισε η Falcon και πουλήθηκε πλήρως επιπλωμένο. Το έργο έχει ολοκληρωθεί και έχει πουληθεί."
+  }
+}

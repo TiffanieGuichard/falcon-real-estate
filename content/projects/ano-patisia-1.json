@@ -1,0 +1,27 @@
+{
+  "order": 60,
+  "id": "ano-patisia-1",
+  "name": {
+    "en": "Apartment in Ano Patisia",
+    "tr": "Ano Patisia'da daire",
+    "el": "Διαμέρισμα στα Άνω Πατήσια"
+  },
+  "area": {
+    "en": "Ano Patisia, Athens",
+    "tr": "Ano Patisia, Atina",
+    "el": "Άνω Πατήσια, Αθήνα"
+  },
+  "status": "soldout",
+  "image": "img/projects/ano-patisia-1/video-9aktMl1escA.jpg",
+  "videos": [
+    {
+      "youtube": "9aktMl1escA",
+      "thumb": "img/projects/ano-patisia-1/video-9aktMl1escA.jpg"
+    }
+  ],
+  "intro": {
+    "en": "A Golden Visa property delivered by Falcon. The project is complete and sold.",
+    "tr": "Falcon tarafından teslim edilen bir Golden Visa mülkü. Proje tamamlandı ve satıldı.",
+    "el": "Ακίνητο Golden Visa που παρέδωσε η Falcon. Το έργο έχει ολοκληρωθεί και έχει πουληθεί."
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "order": 40,
+  "id": "aglavrou",
+  "name": {
+    "en": "Aglavrou",
+    "tr": "Aglavrou",
+    "el": "Αγλαύρου"
+  },
+  "area": {
+    "en": "Koukaki, Athens",
+    "tr": "Koukaki, Atina",
+    "el": "Κουκάκι, Αθήνα"
+  },
+  "status": "soldout",
+  "image": "img/projects/aglavrou/living-room.jpg",
+  "gallery": [
+    {
+      "src": "img/projects/aglavrou/living-room.jpg",
+      "alt": {
+        "en": "Living room",
+        "tr": "Salon",
+        "el": "Σαλόνι"
+      }
+    },
+    {
+      "src": "img/projects/aglavrou/kitchen-dining.jpg",
+      "alt": {
+        "en": "Dining area and kitchen",
+        "tr": "Yemek alanı ve mutfak",
+        "el": "Τραπεζαρία και κουζίνα"
+      }
+    },
+    {
+      "src": "img/projects/aglavrou/living-tv.jpg",
+      "alt": {
+        "en": "Living room",
+        "tr": "Salon",
+        "el": "Σαλόνι"
+      }
+    },
+    {
+      "src": "img/projects/aglavrou/bedroom-1.jpg",
+      "alt": {
+        "en": "Bedroom",
+        "tr": "Yatak odası",
+        "el": "Υπνοδωμάτιο"
+      }
+    },
+    {
+      "src": "img/projects/aglavrou/bedroom-2.jpg",
+      "alt": {
+        "en": "Bedroom",
+        "tr": "Yatak odası",
+        "el": "Υπνοδωμάτιο"
+      }
+    },
+    {
+      "src": "img/projects/aglavrou/balcony.jpg",
+      "alt": {
+        "en": "Balcony",
+        "tr": "Balkon",
+        "el": "Μπαλκόνι"
+      }
+    },
+    {
+      "src": "img/projects/aglavrou/balcony-street.jpg",
+      "alt": {
+        "en": "Balcony",
+        "tr": "Balkon",
+        "el": "Μπαλκόνι"
+      }
+    }
+  ],
+  "intro": {
+    "en": "A Falcon renovation in Koukaki, Athens. The project is complete and sold out.",
+    "tr": "Atina'nın Koukaki semtinde bir Falcon renovasyonu. Proje tamamlandı ve tümü satıldı.",
+    "el": "Ανακαίνιση της Falcon στο Κουκάκι, στην Αθήνα. Το έργο έχει ολοκληρωθεί και έχει πουληθεί."
+  }
+}

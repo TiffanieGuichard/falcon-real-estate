@@ -1,0 +1,119 @@
+{
+  "order": 50,
+  "id": "victoria",
+  "name": {
+    "en": "Apartment in Victoria",
+    "tr": "Victoria'da daire",
+    "el": "Διαμέρισμα στη Βικτώρια"
+  },
+  "area": {
+    "en": "Victoria, Athens",
+    "tr": "Victoria, Atina",
+    "el": "Βικτώρια, Αθήνα"
+  },
+  "status": "completed",
+  "image": "img/projects/victoria/01-living-room.jpg",
+  "gallery": [
+    {
+      "src": "img/projects/victoria/01-living-room.jpg",
+      "alt": {
+        "en": "Living room",
+        "tr": "Salon",
+        "el": "Σαλόνι"
+      }
+    },
+    {
+      "src": "img/projects/victoria/02-living-dining.jpg",
+      "alt": {
+        "en": "Living and dining area",
+        "tr": "Salon ve yemek alanı",
+        "el": "Σαλόνι και τραπεζαρία"
+      }
+    },
+    {
+      "src": "img/projects/victoria/03-living-room.jpg",
+      "alt": {
+        "en": "Living room",
+        "tr": "Salon",
+        "el": "Σαλόνι"
+      }
+    },
+    {
+      "src": "img/projects/victoria/04-living-balcony-door.jpg",
+      "alt": {
+        "en": "Living room",
+        "tr": "Salon",
+        "el": "Σαλόνι"
+      }
+    },
+    {
+      "src": "img/projects/victoria/05-kitchen.jpg",
+      "alt": {
+        "en": "Kitchen",
+        "tr": "Mutfak",
+        "el": "Κουζίνα"
+      }
+    },
+    {
+      "src": "img/projects/victoria/06-bedroom-1.jpg",
+      "alt": {
+        "en": "Bedroom",
+        "tr": "Yatak odası",
+        "el": "Υπνοδωμάτιο"
+      }
+    },
+    {
+      "src": "img/projects/victoria/07-bedroom-2.jpg",
+      "alt": {
+        "en": "Bedroom",
+        "tr": "Yatak odası",
+        "el": "Υπνοδωμάτιο"
+      }
+    },
+    {
+      "src": "img/projects/victoria/08-bedroom-2-wardrobe.jpg",
+      "alt": {
+        "en": "Bedroom",
+        "tr": "Yatak odası",
+        "el": "Υπνοδωμάτιο"
+      }
+    },
+    {
+      "src": "img/projects/victoria/09-bathroom.jpg",
+      "alt": {
+        "en": "Bathroom",
+        "tr": "Banyo",
+        "el": "Μπάνιο"
+      }
+    },
+    {
+      "src": "img/projects/victoria/10-hallway.jpg",
+      "alt": {
+        "en": "Hallway",
+        "tr": "Koridor",
+        "el": "Διάδρομος"
+      }
+    },
+    {
+      "src": "img/projects/victoria/11-entrance.jpg",
+      "alt": {
+        "en": "Entrance hall",
+        "tr": "Giriş holü",
+        "el": "Χολ εισόδου"
+      }
+    },
+    {
+      "src": "img/projects/victoria/12-balcony.jpg",
+      "alt": {
+        "en": "Balcony",
+        "tr": "Balkon",
+        "el": "Μπαλκόνι"
+      }
+    }
+  ],
+  "intro": {
+    "en": "An apartment renovated by Falcon. The renovation is complete.",
+    "tr": "Falcon tarafından yenilenen bir daire. Renovasyon tamamlandı.",
+    "el": "Διαμέρισμα που ανακαίνισε η Falcon. Η ανακαίνιση έχει ολοκληρωθεί."
+  }
+}
