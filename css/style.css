@@ -389,7 +389,7 @@ h3 { font-size: 1.5rem; }
 .cta-band {
   background:
     linear-gradient(rgba(14, 26, 43, 0.88), rgba(14, 26, 43, 0.88)),
-    url('../img/apartment-athens.jpg') center / cover no-repeat;
+    url('../img/projects/asklipiou-46/01-living-kitchen.jpg') center / cover no-repeat;
   color: var(--white);
   text-align: center;
   padding: clamp(4rem, 8vw, 6rem) 0;
