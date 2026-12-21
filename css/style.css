@@ -335,6 +335,16 @@ h3 { font-size: 1.5rem; }
 .gallery-thumb:hover { opacity: 1; }
 .gallery-thumb.active { border-color: var(--gold); opacity: 1; }
 .gallery-thumb img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+/* Project videos (portrait YouTube Shorts) */
+.video-list { display: flex; flex-wrap: wrap; gap: 1.5rem; justify-content: center; }
+.video-box { width: min(360px, 100%); aspect-ratio: 9 / 16; border-radius: var(--radius); overflow: hidden; background: var(--navy); }
+.video-box iframe, .video-play { display: block; width: 100%; height: 100%; border: 0; }
+.video-play { position: relative; padding: 0; cursor: pointer; background: none; }
+.video-play img { width: 100%; height: 100%; object-fit: cover; }
+.video-icon { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 72px; height: 72px; border-radius: 50%; background: rgba(15, 25, 45, 0.75); color: var(--white); font-size: 1.6rem; line-height: 72px; text-align: center; padding-left: 4px; transition: background 0.2s; }
+.video-play:hover .video-icon, .video-play:focus-visible .video-icon { background: var(--gold); }
+.video-note { margin-top: 0.75rem; text-align: center; font-size: 0.8rem; color: var(--muted); }
+.gv-link { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 .gallery figcaption { margin-top: 0.75rem; font-size: 0.8rem; color: var(--muted); }
 
 .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }

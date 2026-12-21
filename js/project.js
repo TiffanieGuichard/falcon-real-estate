@@ -34,6 +34,28 @@ function twoColHtml(left, right) {
     </section>`;
 }
 
+// Videos show a still picture with a play button. YouTube is only
+// contacted when the visitor clicks, so no cookies are set before that.
+function videosHtml(p) {
+  if (!hasItems(p.videos)) return '';
+  const label = t('project.play') + ' – ' + tr(p.name);
+  return `
+    <section class="section-tight">
+      <div class="container">
+        <div class="video-list">
+          ${p.videos.map(v => `
+            <div class="video-box">
+              <button type="button" class="video-play" data-youtube="${escapeHtml(v.youtube)}" aria-label="${escapeHtml(label)}">
+                <img src="${v.thumb}" alt="" loading="lazy" />
+                <span class="video-icon" aria-hidden="true">▶</span>
+              </button>
+            </div>`).join('')}
+        </div>
+        <p class="video-note">${escapeHtml(t('project.videonote'))}</p>
+      </div>
+    </section>`;
+}
+
 function unitsTableHtml(p) {
   const showStatus = p.units.some(u => u.status);
   const area = n => (n == null ? '–' : formatNumber(n));
@@ -69,12 +91,13 @@ function unitsTableHtml(p) {
         <tbody>${rows}</tbody>
       </table>
     </div>
-    ${p.unitsNote ? `<p class="units-note">${escapeHtml(tr(p.unitsNote))}</p>` : ''}`;
+    ${p.unitsNote ? `<p class="units-note">${escapeHtml(tr(p.unitsNote))}</p>` : ''}
+    ${p.pricesConfirmed ? `<p class="units-note">${escapeHtml(t('price.note'))}</p>` : ''}`;
 }
 
 function projectPageHtml(p) {
   const name = escapeHtml(tr(p.name));
-  const gallery = p.gallery && p.gallery.length ? p.gallery : [{ src: p.image, alt: p.name }];
+  const gallery = p.gallery || [];
   const sold = p.status === 'soldout';
   const status = p.status ? `<span class="badge-inline badge-${p.status}">${escapeHtml(t('status.' + p.status))}</span>` : '';
 
@@ -88,10 +111,12 @@ function projectPageHtml(p) {
           ${status ? `<li>${status}</li>` : ''}
           ${p.summary ? `<li>${escapeHtml(tr(p.summary))}</li>` : ''}
           ${p.completion ? `<li>${escapeHtml(t('card.completion'))} ${escapeHtml(p.completion)}</li>` : ''}
+          ${p.goldenVisa ? `<li><a href="visa.html" class="gv-link">${escapeHtml(t('project.gv'))}</a></li>` : ''}
         </ul>
       </div>
     </section>
 
+    ${hasItems(p.gallery) ? `
     <section class="section-tight">
       <div class="container">
         <figure class="gallery">
@@ -105,7 +130,9 @@ function projectPageHtml(p) {
           <figcaption>${escapeHtml(t(p.renders ? 'project.renders' : 'project.photos'))}</figcaption>
         </figure>
       </div>
-    </section>
+    </section>` : ''}
+
+    ${videosHtml(p)}
 
     ${twoColHtml(
       p.intro ? `<h2>${escapeHtml(t('project.about'))}</h2><p class="lead">${escapeHtml(tr(p.intro))}</p>` : '',
@@ -165,6 +192,16 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Clicking a small photo shows it as the big one.
   main.addEventListener('click', e => {
+    const play = e.target.closest('.video-play');
+    if (play) {
+      const frame = document.createElement('iframe');
+      frame.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(play.dataset.youtube) + '?autoplay=1&rel=0';
+      frame.title = play.getAttribute('aria-label');
+      frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      frame.allowFullscreen = true;
+      play.replaceWith(frame);
+      return;
+    }
     const thumb = e.target.closest('.gallery-thumb');
     if (!thumb) return;
     const big = document.getElementById('gallery-main');

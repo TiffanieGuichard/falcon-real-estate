@@ -28,6 +28,13 @@
 //                 or null (the Status column only appears when at
 //                 least one unit has a status)
 //  - unitsNote:   short note shown under the units table
+//  - goldenVisa:  true shows "Golden Visa eligible (€250,000 route)".
+//                 Only set it when Kerim/his lawyer has confirmed it.
+//  - videos:      YouTube videos, e.g.
+//                 [{ youtube: 'AJryoC7JIyQ', thumb: 'img/projects/<id>/video.jpg' }]
+//                 (youtube = the code at the end of the video link).
+//                 The video only loads from YouTube when someone
+//                 clicks play.
 // ============================================================
 const projects = [
   {
@@ -96,21 +103,22 @@ const projects = [
       { en: 'Wiring for a security camera system (lobby and building perimeter)', tr: 'Güvenlik kamera sistemi için altyapı (lobi ve bina çevresi)', el: 'Προεγκατάσταση για σύστημα καμερών ασφαλείας (είσοδος και περίμετρος)' },
     ],
 
-    // Prices from the sales brochure (page 14). NOT CONFIRMED yet:
-    // keep pricesConfirmed false until Kerim says they are current.
+    // Prices from the sales brochure (page 14), confirmed current
+    // on 2026-12-21.
     // Indoor sizes: the floor plans (brochure pages 9–11) differ a
     // little for some units (e.g. C1 45.20 vs 46.5). Check with Kerim.
-    pricesConfirmed: false,
+    pricesConfirmed: true,
+    goldenVisa: true,
     units: [
-      { unit: 'G1', floor: 0, bedrooms: 1, bathrooms: 1, indoor: 44.2, veranda: null, total: 71.04, price: 290000, status: null },
-      { unit: 'G2', floor: 0, bedrooms: 1, bathrooms: 1, indoor: 47.5, veranda: null, total: 74.34, price: 303000, status: null },
-      { unit: 'G3', floor: 0, bedrooms: 1, bathrooms: 1, indoor: 42, veranda: null, total: 68.84, price: 282000, status: null },
-      { unit: 'A1', floor: 1, bedrooms: 1, bathrooms: 1, indoor: 44, veranda: 4.2, total: 75.91, price: 306000, status: null },
-      { unit: 'A2', floor: 1, bedrooms: 1, bathrooms: 1, indoor: 47.5, veranda: null, total: 75.27, price: 303000, status: null },
-      { unit: 'B1', floor: 2, bedrooms: 1, bathrooms: 1, indoor: 44, veranda: 4.2, total: 75.91, price: 306000, status: null },
-      { unit: 'B2', floor: 2, bedrooms: 1, bathrooms: 1, indoor: 47.5, veranda: null, total: 75.27, price: 303000, status: null },
-      { unit: 'C1', floor: 3, bedrooms: 1, bathrooms: 1, indoor: 46.5, veranda: null, total: 72.04, price: 299000, status: null },
-      { unit: 'C2', floor: 3, bedrooms: 1, bathrooms: 1, indoor: 44.5, veranda: 6.67, total: 81.02, price: 312000, status: null },
+      { unit: 'G1', floor: 0, bedrooms: 1, bathrooms: 1, indoor: 44.2, veranda: null, total: 71.04, price: 290000, status: 'available' },
+      { unit: 'G2', floor: 0, bedrooms: 1, bathrooms: 1, indoor: 47.5, veranda: null, total: 74.34, price: 303000, status: 'available' },
+      { unit: 'G3', floor: 0, bedrooms: 1, bathrooms: 1, indoor: 42, veranda: null, total: 68.84, price: 282000, status: 'available' },
+      { unit: 'A1', floor: 1, bedrooms: 1, bathrooms: 1, indoor: 44, veranda: 4.2, total: 75.91, price: 306000, status: 'available' },
+      { unit: 'A2', floor: 1, bedrooms: 1, bathrooms: 1, indoor: 47.5, veranda: null, total: 75.27, price: 303000, status: 'available' },
+      { unit: 'B1', floor: 2, bedrooms: 1, bathrooms: 1, indoor: 44, veranda: 4.2, total: 75.91, price: 306000, status: 'available' },
+      { unit: 'B2', floor: 2, bedrooms: 1, bathrooms: 1, indoor: 47.5, veranda: null, total: 75.27, price: 303000, status: 'available' },
+      { unit: 'C1', floor: 3, bedrooms: 1, bathrooms: 1, indoor: 46.5, veranda: null, total: 72.04, price: 299000, status: 'reserved' },
+      { unit: 'C2', floor: 3, bedrooms: 1, bathrooms: 1, indoor: 44.5, veranda: 6.67, total: 81.02, price: 312000, status: 'available' },
     ],
     unitsNote: {
       en: 'Sizes in m². The total area includes a private storage room (3.75 m²) and a share of the common areas (23.09 m²).',
@@ -202,7 +210,8 @@ const projects = [
     // To confirm with Kerim: is 'Victoria' the project name or the area
     // (Victoria / Βικτώρια, Athens)? Street, year, number of apartments.
     id: 'victoria',
-    name: { en: 'Victoria', tr: 'Victoria', el: 'Βικτώρια' },
+    name: { en: 'Apartment in Victoria', tr: "Victoria'da daire", el: 'Διαμέρισμα στη Βικτώρια' },
+    area: { en: 'Victoria, Athens', tr: 'Victoria, Atina', el: 'Βικτώρια, Αθήνα' },
     status: 'completed',
     image: 'img/projects/victoria/01-living-room.jpg',
     gallery: [
@@ -223,6 +232,48 @@ const projects = [
       en: 'An apartment renovated by Falcon. The renovation is complete.',
       tr: 'Falcon tarafından yenilenen bir daire. Renovasyon tamamlandı.',
       el: 'Διαμέρισμα που ανακαίνισε η Falcon. Η ανακαίνιση έχει ολοκληρωθεί.',
+    },
+  },
+  {
+    // From Kerim's YouTube short 9aktMl1escA. Ask Kerim: street, photos, year, size.
+    id: 'ano-patisia-1',
+    name: { en: 'Apartment in Ano Patisia', tr: "Ano Patisia'da daire", el: 'Διαμέρισμα στα Άνω Πατήσια' },
+    area: { en: 'Ano Patisia, Athens', tr: 'Ano Patisia, Atina', el: 'Άνω Πατήσια, Αθήνα' },
+    status: 'soldout',
+    image: 'img/projects/ano-patisia-1/video-9aktMl1escA.jpg',
+    videos: [{ youtube: '9aktMl1escA', thumb: 'img/projects/ano-patisia-1/video-9aktMl1escA.jpg' }],
+    intro: {
+      en: 'A Golden Visa property delivered by Falcon. The project is complete and sold.',
+      tr: 'Falcon tarafından teslim edilen bir Golden Visa mülkü. Proje tamamlandı ve satıldı.',
+      el: 'Ακίνητο Golden Visa που παρέδωσε η Falcon. Το έργο έχει ολοκληρωθεί και έχει πουληθεί.',
+    },
+  },
+  {
+    // From Kerim's YouTube short AJryoC7JIyQ. Ask Kerim: street, photos, year, size.
+    id: 'ano-patisia-2',
+    name: { en: 'Garden apartment in Ano Patisia', tr: "Ano Patisia'da bahçeli daire", el: 'Διαμέρισμα με κήπο στα Άνω Πατήσια' },
+    area: { en: 'Ano Patisia, Athens', tr: 'Ano Patisia, Atina', el: 'Άνω Πατήσια, Αθήνα' },
+    status: 'soldout',
+    image: 'img/projects/ano-patisia-2/video-AJryoC7JIyQ.jpg',
+    videos: [{ youtube: 'AJryoC7JIyQ', thumb: 'img/projects/ano-patisia-2/video-AJryoC7JIyQ.jpg' }],
+    intro: {
+      en: 'A Golden Visa property delivered by Falcon. The project is complete and sold.',
+      tr: 'Falcon tarafından teslim edilen bir Golden Visa mülkü. Proje tamamlandı ve satıldı.',
+      el: 'Ακίνητο Golden Visa που παρέδωσε η Falcon. Το έργο έχει ολοκληρωθεί και έχει πουληθεί.',
+    },
+  },
+  {
+    // From Kerim's YouTube short 2dhsR0HNrTo. Ask Kerim: street, photos, year, size.
+    id: 'kallithea-1',
+    name: { en: 'Apartment in Kallithea', tr: "Kallithea'da daire", el: 'Διαμέρισμα στην Καλλιθέα' },
+    area: { en: 'Kallithea, Athens', tr: 'Kallithea, Atina', el: 'Καλλιθέα, Αθήνα' },
+    status: 'soldout',
+    image: 'img/projects/kallithea-1/video-2dhsR0HNrTo.jpg',
+    videos: [{ youtube: '2dhsR0HNrTo', thumb: 'img/projects/kallithea-1/video-2dhsR0HNrTo.jpg' }],
+    intro: {
+      en: 'A Golden Visa property delivered by Falcon. The project is complete and sold.',
+      tr: 'Falcon tarafından teslim edilen bir Golden Visa mülkü. Proje tamamlandı ve satıldı.',
+      el: 'Ακίνητο Golden Visa που παρέδωσε η Falcon. Το έργο έχει ολοκληρωθεί και έχει πουληθεί.',
     },
   },
 ];

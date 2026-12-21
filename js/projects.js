@@ -28,13 +28,20 @@ function projectCardHtml(p) {
     </article>`;
 }
 
+// Projects you can still buy come first, sold-out ones last.
+// Otherwise the order is the same as in js/data.js.
+function sortedProjects() {
+  const sold = p => (p.status === 'soldout' ? 1 : 0);
+  return projects.slice().sort((a, b) => sold(a) - sold(b));
+}
+
 document.addEventListener('DOMContentLoaded', () => {
   const list = document.getElementById('project-list');
   if (!list) return;
 
   const render = () => {
     list.innerHTML = projects.length
-      ? projects.map(projectCardHtml).join('')
+      ? sortedProjects().map(projectCardHtml).join('')
       : `<p class="empty">${escapeHtml(t('projects.empty'))}</p>`;
   };
 
