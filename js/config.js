@@ -8,7 +8,7 @@ const SITE = {
 
   // WhatsApp number with country code, e.g. '+905321234567'
   // (adds a green chat button in the corner of every page)
-  whatsapp: '+306943149520',
+  whatsapp: '+30 6943 149520',
 
   // Email address, e.g. 'info@falconrealestate.com'
   email: '', // hidden until Kerim chooses an address

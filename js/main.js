@@ -109,14 +109,14 @@ function setupContactForm() {
     status.className = 'form-status ' + kind;
   };
 
-  // Pre-fill the message when coming from a property ("Ask about this property").
-  const propertyId = new URLSearchParams(location.search).get('property');
-  if (propertyId && typeof properties !== 'undefined') {
-    const p = properties.find(x => x.id === propertyId);
+  // Pre-fill the message when coming from a project ("Ask about this project").
+  const projectId = new URLSearchParams(location.search).get('project');
+  if (projectId && typeof projects !== 'undefined') {
+    const p = projects.find(x => x.id === projectId);
     if (p) {
-      form.querySelector('[name="Property"]').value = p.title.en + ' (' + p.id + ')';
+      form.querySelector('[name="Project"]').value = p.name.en + ' (' + p.id + ')';
       const message = form.querySelector('#message');
-      if (!message.value) message.value = t('form.propertyPrefix') + ' ' + tr(p.title) + '\n\n';
+      if (!message.value) message.value = t('form.projectPrefix') + ' ' + tr(p.name) + '\n\n';
     }
   }
 

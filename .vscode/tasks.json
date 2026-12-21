@@ -1,0 +1,14 @@
+{
+  // "Open website": press Cmd+Shift+B in VS Code to open the site in your browser.
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Open website",
+      "type": "shell",
+      "command": "open index.html",
+      "presentation": { "reveal": "silent" },
+      "problemMatcher": [],
+      "group": { "kind": "build", "isDefault": true }
+    }
+  ]
+}
