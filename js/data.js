@@ -203,7 +203,7 @@ const projects = [
     // (Victoria / Βικτώρια, Athens)? Street, year, number of apartments.
     id: 'victoria',
     name: { en: 'Victoria', tr: 'Victoria', el: 'Βικτώρια' },
-    status: 'soldout',
+    status: 'completed',
     image: 'img/projects/victoria/01-living-room.jpg',
     gallery: [
       { src: 'img/projects/victoria/01-living-room.jpg', alt: { en: 'Living room', tr: 'Salon', el: 'Σαλόνι' } },
@@ -220,9 +220,9 @@ const projects = [
       { src: 'img/projects/victoria/12-balcony.jpg', alt: { en: 'Balcony', tr: 'Balkon', el: 'Μπαλκόνι' } },
     ],
     intro: {
-      en: 'An apartment renovated by Falcon. The project is complete and sold out.',
-      tr: 'Falcon tarafından yenilenen bir daire. Proje tamamlandı ve tümü satıldı.',
-      el: 'Διαμέρισμα που ανακαίνισε η Falcon. Το έργο έχει ολοκληρωθεί και έχει πουληθεί.',
+      en: 'An apartment renovated by Falcon. The renovation is complete.',
+      tr: 'Falcon tarafından yenilenen bir daire. Renovasyon tamamlandı.',
+      el: 'Διαμέρισμα που ανακαίνισε η Falcon. Η ανακαίνιση έχει ολοκληρωθεί.',
     },
   },
 ];
