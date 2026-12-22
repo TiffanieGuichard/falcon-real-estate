@@ -475,6 +475,11 @@ const projects = [
       "tr": "Gazias 1",
       "el": "Gazias 1"
     },
+    "area": {
+      "en": "Ilisia, Athens",
+      "tr": "Ilisia, Atina",
+      "el": "Ιλίσια, Αθήνα"
+    },
     "status": "soldout",
     "image": "img/projects/gazias-1/01-living-dining.jpg",
     "gallery": [
