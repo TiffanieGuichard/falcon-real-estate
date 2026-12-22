@@ -46,7 +46,7 @@ Visitors switch between EN, TR and EL in the menu, and the choice is remembered.
 
 ## Projects editor (Pages CMS)
 
-Kerim can add and edit projects from his phone at https://app.pagescms.org (free). Each save is a commit to `main`. The GitHub Action in `.github/workflows/build-data.yml` then shrinks new photos, removes their location data and rebuilds `js/data.js`.
+Kerim can add and edit projects from his phone at https://app.pagescms.org (free). Each save is a commit to `main`. The GitHub Action in `.github/workflows/build-data.yml` then shrinks new photos, removes their location data, makes small copies for cards and thumbnails (`img/thumbs/`), and rebuilds `js/data.js` and `sitemap.xml`.
 
 One-time setup (by the repo owner):
 

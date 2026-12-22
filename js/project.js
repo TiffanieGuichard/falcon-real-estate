@@ -99,6 +99,12 @@ function unitsTableHtml(p) {
     ${p.pricesConfirmed ? `<p class="units-note">${escapeHtml(t('price.note'))}</p>` : ''}`;
 }
 
+// The big gallery photo: phones get the small copy, larger screens the full photo.
+function galleryImgAttrs(g) {
+  if (!g.small) return `src="${g.src}"`;
+  return `src="${g.src}" srcset="${g.small} 800w, ${g.src} 1400w" sizes="(max-width: 1180px) 100vw, 1180px"`;
+}
+
 function projectPageHtml(p) {
   const name = escapeHtml(tr(p.name));
   const gallery = p.gallery || [];
@@ -124,11 +130,11 @@ function projectPageHtml(p) {
     <section class="section-tight">
       <div class="container">
         <figure class="gallery">
-          <img id="gallery-main" class="gallery-main" src="${gallery[0].src}" alt="${escapeHtml(tr(gallery[0].alt))}" />
+          <img id="gallery-main" class="gallery-main" ${galleryImgAttrs(gallery[0])} alt="${escapeHtml(tr(gallery[0].alt))}" />
           <div class="gallery-thumbs">
             ${gallery.map((g, i) => `
-              <button type="button" class="gallery-thumb${i === 0 ? ' active' : ''}" data-src="${g.src}" data-alt="${escapeHtml(tr(g.alt))}" aria-label="${escapeHtml(tr(g.alt))}">
-                <img src="${g.src}" alt="" loading="lazy" />
+              <button type="button" class="gallery-thumb${i === 0 ? ' active' : ''}" data-index="${i}" aria-label="${escapeHtml(tr(g.alt))}">
+                <img src="${g.small || g.src}" alt="" loading="lazy" />
               </button>`).join('')}
           </div>
           <figcaption>${escapeHtml(t(p.renders ? 'project.renders' : 'project.photos'))}</figcaption>
@@ -211,9 +217,9 @@ document.addEventListener('DOMContentLoaded', () => {
     }
     const thumb = e.target.closest('.gallery-thumb');
     if (!thumb) return;
+    const g = project.gallery[Number(thumb.dataset.index)];
     const big = document.getElementById('gallery-main');
-    big.src = thumb.dataset.src;
-    big.alt = thumb.dataset.alt;
+    big.outerHTML = `<img id="gallery-main" class="gallery-main" ${galleryImgAttrs(g)} alt="${escapeHtml(tr(g.alt))}" />`;
     main.querySelectorAll('.gallery-thumb').forEach(b => b.classList.toggle('active', b === thumb));
   });
 

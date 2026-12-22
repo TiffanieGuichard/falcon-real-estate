@@ -25,6 +25,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # full history, to see which photos changed
 
       - uses: actions/setup-node@v4
         with:
@@ -44,14 +46,40 @@ jobs:
             fi
           done
 
-      - name: Rebuild js/data.js
+      - name: Make small copies for cards and thumbnails (img/thumbs)
+        shell: bash
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          # Photos changed in this push (so a replaced photo gets a new small copy).
+          changed=""
+          if [ -n "$BEFORE" ] && git cat-file -e "$BEFORE" 2>/dev/null; then
+            changed=$(git diff --name-only "$BEFORE" HEAD -- img/projects)
+          fi
+          find img/projects -type f \( -iname '*.jpg' -o -iname '*.jpeg' -o -iname '*.png' \) | while read -r f; do
+            t="img/thumbs/${f#img/projects/}"
+            if [ ! -f "$t" ] || grep -qxF "$f" <<< "$changed"; then
+              echo "Small copy of $f"
+              mkdir -p "$(dirname "$t")"
+              magick "${f}[0]" -auto-orient -resize '800x800>' -strip -quality 72 -interlace Plane "$t" 2>/dev/null \
+                || convert "${f}[0]" -auto-orient -resize '800x800>' -strip -quality 72 -interlace Plane "$t"
+            fi
+          done
+          # Remove small copies whose photo was deleted.
+          if [ -d img/thumbs ]; then
+            find img/thumbs -type f | while read -r t; do
+              [ -f "img/projects/${t#img/thumbs/}" ] || { echo "Removing $t"; rm "$t"; }
+            done
+          fi
+
+      - name: Rebuild js/data.js and sitemap.xml
         run: node scripts/build-data.js
 
       - name: Save the changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add js/data.js sitemap.xml img/projects
+          git add -A js/data.js sitemap.xml img/projects img/thumbs
           if git diff --cached --quiet; then
             echo "Nothing to update."
           else

@@ -6,7 +6,7 @@
   --navy: #0e1a2b;
   --navy-2: #172a42;
   --gold: #b8975a;
-  --gold-dark: #9c7d45;
+  --gold-dark: #7a6033; /* gold for small text on light backgrounds (easy to read) */
   --cream: #f7f4ee;
   --sand: #ece5d8;
   --ink: #1d232b;
@@ -65,9 +65,11 @@ h3 { font-size: 1.5rem; }
   font-weight: 600;
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: var(--gold);
+  color: var(--gold-dark);
   margin-bottom: 1rem;
 }
+/* On the dark navy bands the lighter gold is easy to read. */
+.hero .eyebrow, .page-hero .eyebrow, .project-hero .eyebrow { color: var(--gold); }
 .section-head { max-width: 640px; margin-bottom: 3rem; }
 .section-head.center { margin-inline: auto; text-align: center; }
 .section-head p { color: var(--muted); margin-top: 1rem; }
@@ -85,8 +87,8 @@ h3 { font-size: 1.5rem; }
   border-radius: var(--radius);
   transition: background 0.25s, color 0.25s, border-color 0.25s;
 }
-.btn-gold { background: var(--gold); color: var(--white); }
-.btn-gold:hover { background: var(--gold-dark); }
+.btn-gold { background: var(--gold); color: var(--navy); }
+.btn-gold:hover { background: var(--gold-dark); color: var(--white); }
 .btn-outline-light { border-color: rgba(255, 255, 255, 0.7); color: var(--white); }
 .btn-outline-light:hover { background: var(--white); color: var(--navy); }
 .btn-outline { border-color: var(--navy); color: var(--navy); }
@@ -153,7 +155,7 @@ h3 { font-size: 1.5rem; }
 }
 .lang-switch button + button { border-left: 1px solid rgba(255, 255, 255, 0.25); }
 .lang-switch button:hover { color: var(--white); }
-.lang-switch button.active { background: var(--gold); color: var(--white); }
+.lang-switch button.active { background: var(--gold); color: var(--navy); }
 
 .hamburger {
   display: none;
@@ -394,7 +396,7 @@ h3 { font-size: 1.5rem; }
 .feature-num {
   font-family: var(--serif);
   font-size: 2.6rem;
-  color: var(--gold);
+  color: var(--gold-dark);
   line-height: 1;
   display: block;
   margin-bottom: 1rem;
@@ -547,7 +549,9 @@ h3 { font-size: 1.5rem; }
 .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 3rem; padding-bottom: 3rem; }
 .site-footer .logo { margin-bottom: 1.25rem; }
 .site-footer .logo img { height: 64px; }
-.site-footer h4 {
+.site-footer .footer-title {
+  font-family: var(--sans);
+  line-height: 1.6;
   color: var(--white);
   font-size: 0.75rem;
   font-weight: 600;
@@ -660,3 +664,7 @@ h3 { font-size: 1.5rem; }
 }
 .skip-link:focus { top: 1rem; }
 main:focus { outline: none; }
+
+/* Project pages: keep a screen's height free while the projects are drawn,
+   so the footer doesn't jump down. */
+#project-page:empty, #project-list:empty { min-height: 100vh; }

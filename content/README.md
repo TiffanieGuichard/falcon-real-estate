@@ -35,6 +35,7 @@ Only **id**, **name**, **status** and **one photo** are required. Anything left 
 ## Photos
 
 - JPG photos straight from the phone are fine. After saving, GitHub makes them smaller (1400 px) and removes their hidden data, such as the GPS location.
+- GitHub also makes a small copy of each photo in `img/thumbs/` for the project cards and thumbnails, so pages load fast on phones. Don't edit that folder; it is kept up to date by itself. (When adding photos by hand, run the commands in `.github/workflows/build-data.yml`, or just push and let GitHub do it.)
 - Don't upload photos that show people, documents or anything private.
 - Use real photos only. Mark renders with `renders`.
 

@@ -35,7 +35,8 @@ const projects = [
           "en": "The building from the street corner",
           "tr": "Binanın köşeden görünümü",
           "el": "Το κτίριο από τη γωνία του δρόμου"
-        }
+        },
+        "small": "img/thumbs/etolikou-77/render-exterior.jpg"
       },
       {
         "src": "img/projects/etolikou-77/render-living.jpg",
@@ -43,7 +44,8 @@ const projects = [
           "en": "Living room and kitchen",
           "tr": "Salon ve mutfak",
           "el": "Σαλόνι και κουζίνα"
-        }
+        },
+        "small": "img/thumbs/etolikou-77/render-living.jpg"
       },
       {
         "src": "img/projects/etolikou-77/render-kitchen.jpg",
@@ -51,7 +53,8 @@ const projects = [
           "en": "Kitchen and dining area",
           "tr": "Mutfak ve yemek alanı",
           "el": "Κουζίνα και τραπεζαρία"
-        }
+        },
+        "small": "img/thumbs/etolikou-77/render-kitchen.jpg"
       },
       {
         "src": "img/projects/etolikou-77/render-bathroom.jpg",
@@ -59,7 +62,8 @@ const projects = [
           "en": "Bathroom",
           "tr": "Banyo",
           "el": "Μπάνιο"
-        }
+        },
+        "small": "img/thumbs/etolikou-77/render-bathroom.jpg"
       },
       {
         "src": "img/projects/etolikou-77/render-roof-terrace.jpg",
@@ -67,7 +71,8 @@ const projects = [
           "en": "Roof terrace with pergola",
           "tr": "Pergolalı çatı terası",
           "el": "Ταράτσα με πέργκολα"
-        }
+        },
+        "small": "img/thumbs/etolikou-77/render-roof-terrace.jpg"
       },
       {
         "src": "img/projects/etolikou-77/render-gym.jpg",
@@ -75,7 +80,8 @@ const projects = [
           "en": "Gym and game room",
           "tr": "Spor salonu ve oyun odası",
           "el": "Γυμναστήριο και αίθουσα παιχνιδιών"
-        }
+        },
+        "small": "img/thumbs/etolikou-77/render-gym.jpg"
       },
       {
         "src": "img/projects/etolikou-77/render-exterior-front.jpg",
@@ -83,7 +89,8 @@ const projects = [
           "en": "The building from the front",
           "tr": "Binanın önden görünümü",
           "el": "Η πρόσοψη του κτιρίου"
-        }
+        },
+        "small": "img/thumbs/etolikou-77/render-exterior-front.jpg"
       }
     ],
     "intro": {
@@ -321,7 +328,8 @@ const projects = [
       "en": "Sizes in m². The total area includes a private storage room (3.75 m²) and a share of the common areas (23.09 m²).",
       "tr": "Ölçüler m² cinsindendir. Toplam alana özel depo (3,75 m²) ve ortak alan payı (23,09 m²) dahildir.",
       "el": "Τα εμβαδά σε τ.μ. Το συνολικό εμβαδό περιλαμβάνει ιδιωτική αποθήκη (3,75 τ.μ.) και ποσοστό κοινόχρηστων χώρων (23,09 τ.μ.)."
-    }
+    },
+    "imageSmall": "img/thumbs/etolikou-77/render-exterior.jpg"
   },
   {
     "order": 20,
@@ -340,7 +348,8 @@ const projects = [
           "en": "Living room and kitchen",
           "tr": "Salon ve mutfak",
           "el": "Σαλόνι και κουζίνα"
-        }
+        },
+        "small": "img/thumbs/asklipiou-46/01-living-kitchen.jpg"
       },
       {
         "src": "img/projects/asklipiou-46/02-living-dining.jpg",
@@ -348,7 +357,8 @@ const projects = [
           "en": "Living and dining area",
           "tr": "Salon ve yemek alanı",
           "el": "Σαλόνι και τραπεζαρία"
-        }
+        },
+        "small": "img/thumbs/asklipiou-46/02-living-dining.jpg"
       },
       {
         "src": "img/projects/asklipiou-46/03-dining-kitchen.jpg",
@@ -356,7 +366,8 @@ const projects = [
           "en": "Dining area and kitchen",
           "tr": "Yemek alanı ve mutfak",
           "el": "Τραπεζαρία και κουζίνα"
-        }
+        },
+        "small": "img/thumbs/asklipiou-46/03-dining-kitchen.jpg"
       },
       {
         "src": "img/projects/asklipiou-46/04-living-entrance.jpg",
@@ -364,7 +375,8 @@ const projects = [
           "en": "Living room",
           "tr": "Salon",
           "el": "Σαλόνι"
-        }
+        },
+        "small": "img/thumbs/asklipiou-46/04-living-entrance.jpg"
       },
       {
         "src": "img/projects/asklipiou-46/05-bedroom-1.jpg",
@@ -372,7 +384,8 @@ const projects = [
           "en": "Bedroom",
           "tr": "Yatak odası",
           "el": "Υπνοδωμάτιο"
-        }
+        },
+        "small": "img/thumbs/asklipiou-46/05-bedroom-1.jpg"
       },
       {
         "src": "img/projects/asklipiou-46/06-bedroom-1-ensuite.jpg",
@@ -380,7 +393,8 @@ const projects = [
           "en": "Bedroom",
           "tr": "Yatak odası",
           "el": "Υπνοδωμάτιο"
-        }
+        },
+        "small": "img/thumbs/asklipiou-46/06-bedroom-1-ensuite.jpg"
       },
       {
         "src": "img/projects/asklipiou-46/07-bedroom-2.jpg",
@@ -388,7 +402,8 @@ const projects = [
           "en": "Bedroom",
           "tr": "Yatak odası",
           "el": "Υπνοδωμάτιο"
-        }
+        },
+        "small": "img/thumbs/asklipiou-46/07-bedroom-2.jpg"
       },
       {
         "src": "img/projects/asklipiou-46/08-bedroom-2-wardrobe.jpg",
@@ -396,7 +411,8 @@ const projects = [
           "en": "Bedroom",
           "tr": "Yatak odası",
           "el": "Υπνοδωμάτιο"
-        }
+        },
+        "small": "img/thumbs/asklipiou-46/08-bedroom-2-wardrobe.jpg"
       },
       {
         "src": "img/projects/asklipiou-46/09-bathroom.jpg",
@@ -404,7 +420,8 @@ const projects = [
           "en": "Bathroom",
           "tr": "Banyo",
           "el": "Μπάνιο"
-        }
+        },
+        "small": "img/thumbs/asklipiou-46/09-bathroom.jpg"
       },
       {
         "src": "img/projects/asklipiou-46/10-wc.jpg",
@@ -412,7 +429,8 @@ const projects = [
           "en": "Guest WC",
           "tr": "Misafir WC",
           "el": "WC"
-        }
+        },
+        "small": "img/thumbs/asklipiou-46/10-wc.jpg"
       },
       {
         "src": "img/projects/asklipiou-46/11-hallway.jpg",
@@ -420,7 +438,8 @@ const projects = [
           "en": "Hallway",
           "tr": "Koridor",
           "el": "Διάδρομος"
-        }
+        },
+        "small": "img/thumbs/asklipiou-46/11-hallway.jpg"
       },
       {
         "src": "img/projects/asklipiou-46/12-balcony.jpg",
@@ -428,7 +447,8 @@ const projects = [
           "en": "Balcony",
           "tr": "Balkon",
           "el": "Μπαλκόνι"
-        }
+        },
+        "small": "img/thumbs/asklipiou-46/12-balcony.jpg"
       },
       {
         "src": "img/projects/asklipiou-46/13-balcony-trees.jpg",
@@ -436,14 +456,16 @@ const projects = [
           "en": "Balcony",
           "tr": "Balkon",
           "el": "Μπαλκόνι"
-        }
+        },
+        "small": "img/thumbs/asklipiou-46/13-balcony-trees.jpg"
       }
     ],
     "intro": {
       "en": "An apartment renovated by Falcon and sold fully furnished. The project is complete and sold out.",
       "tr": "Falcon tarafından yenilenen ve tam eşyalı olarak satılan bir daire. Proje tamamlandı ve tümü satıldı.",
       "el": "Διαμέρισμα που ανακαίνισε η Falcon και πουλήθηκε πλήρως επιπλωμένο. Το έργο έχει ολοκληρωθεί και έχει πουληθεί."
-    }
+    },
+    "imageSmall": "img/thumbs/asklipiou-46/01-living-kitchen.jpg"
   },
   {
     "order": 30,
@@ -462,7 +484,8 @@ const projects = [
           "en": "Living and dining area",
           "tr": "Salon ve yemek alanı",
           "el": "Σαλόνι και τραπεζαρία"
-        }
+        },
+        "small": "img/thumbs/gazias-1/01-living-dining.jpg"
       },
       {
         "src": "img/projects/gazias-1/02-living-room.jpg",
@@ -470,7 +493,8 @@ const projects = [
           "en": "Living room",
           "tr": "Salon",
           "el": "Σαλόνι"
-        }
+        },
+        "small": "img/thumbs/gazias-1/02-living-room.jpg"
       },
       {
         "src": "img/projects/gazias-1/03-living-tv.jpg",
@@ -478,7 +502,8 @@ const projects = [
           "en": "Living room",
           "tr": "Salon",
           "el": "Σαλόνι"
-        }
+        },
+        "small": "img/thumbs/gazias-1/03-living-tv.jpg"
       },
       {
         "src": "img/projects/gazias-1/04-kitchen.jpg",
@@ -486,7 +511,8 @@ const projects = [
           "en": "Kitchen",
           "tr": "Mutfak",
           "el": "Κουζίνα"
-        }
+        },
+        "small": "img/thumbs/gazias-1/04-kitchen.jpg"
       },
       {
         "src": "img/projects/gazias-1/05-kitchen-dining.jpg",
@@ -494,7 +520,8 @@ const projects = [
           "en": "Dining area and kitchen",
           "tr": "Yemek alanı ve mutfak",
           "el": "Τραπεζαρία και κουζίνα"
-        }
+        },
+        "small": "img/thumbs/gazias-1/05-kitchen-dining.jpg"
       },
       {
         "src": "img/projects/gazias-1/06-kitchen-fridge.jpg",
@@ -502,7 +529,8 @@ const projects = [
           "en": "Kitchen",
           "tr": "Mutfak",
           "el": "Κουζίνα"
-        }
+        },
+        "small": "img/thumbs/gazias-1/06-kitchen-fridge.jpg"
       },
       {
         "src": "img/projects/gazias-1/07-bedroom-1.jpg",
@@ -510,7 +538,8 @@ const projects = [
           "en": "Bedroom",
           "tr": "Yatak odası",
           "el": "Υπνοδωμάτιο"
-        }
+        },
+        "small": "img/thumbs/gazias-1/07-bedroom-1.jpg"
       },
       {
         "src": "img/projects/gazias-1/08-bedroom-1-front.jpg",
@@ -518,7 +547,8 @@ const projects = [
           "en": "Bedroom",
           "tr": "Yatak odası",
           "el": "Υπνοδωμάτιο"
-        }
+        },
+        "small": "img/thumbs/gazias-1/08-bedroom-1-front.jpg"
       },
       {
         "src": "img/projects/gazias-1/09-bedroom-2.jpg",
@@ -526,7 +556,8 @@ const projects = [
           "en": "Bedroom",
           "tr": "Yatak odası",
           "el": "Υπνοδωμάτιο"
-        }
+        },
+        "small": "img/thumbs/gazias-1/09-bedroom-2.jpg"
       },
       {
         "src": "img/projects/gazias-1/10-bathroom.jpg",
@@ -534,7 +565,8 @@ const projects = [
           "en": "Bathroom",
           "tr": "Banyo",
           "el": "Μπάνιο"
-        }
+        },
+        "small": "img/thumbs/gazias-1/10-bathroom.jpg"
       },
       {
         "src": "img/projects/gazias-1/11-shower-laundry.jpg",
@@ -542,7 +574,8 @@ const projects = [
           "en": "Bathroom",
           "tr": "Banyo",
           "el": "Μπάνιο"
-        }
+        },
+        "small": "img/thumbs/gazias-1/11-shower-laundry.jpg"
       },
       {
         "src": "img/projects/gazias-1/12-balcony-lounge.jpg",
@@ -550,7 +583,8 @@ const projects = [
           "en": "Balcony",
           "tr": "Balkon",
           "el": "Μπαλκόνι"
-        }
+        },
+        "small": "img/thumbs/gazias-1/12-balcony-lounge.jpg"
       },
       {
         "src": "img/projects/gazias-1/13-balcony-dining.jpg",
@@ -558,14 +592,16 @@ const projects = [
           "en": "Balcony",
           "tr": "Balkon",
           "el": "Μπαλκόνι"
-        }
+        },
+        "small": "img/thumbs/gazias-1/13-balcony-dining.jpg"
       }
     ],
     "intro": {
       "en": "An apartment renovated by Falcon and sold fully furnished. The project is complete and sold out.",
       "tr": "Falcon tarafından yenilenen ve tam eşyalı olarak satılan bir daire. Proje tamamlandı ve tümü satıldı.",
       "el": "Διαμέρισμα που ανακαίνισε η Falcon και πουλήθηκε πλήρως επιπλωμένο. Το έργο έχει ολοκληρωθεί και έχει πουληθεί."
-    }
+    },
+    "imageSmall": "img/thumbs/gazias-1/01-living-dining.jpg"
   },
   {
     "order": 40,
@@ -589,7 +625,8 @@ const projects = [
           "en": "Living room",
           "tr": "Salon",
           "el": "Σαλόνι"
-        }
+        },
+        "small": "img/thumbs/aglavrou/living-room.jpg"
       },
       {
         "src": "img/projects/aglavrou/kitchen-dining.jpg",
@@ -597,7 +634,8 @@ const projects = [
           "en": "Dining area and kitchen",
           "tr": "Yemek alanı ve mutfak",
           "el": "Τραπεζαρία και κουζίνα"
-        }
+        },
+        "small": "img/thumbs/aglavrou/kitchen-dining.jpg"
       },
       {
         "src": "img/projects/aglavrou/living-tv.jpg",
@@ -605,7 +643,8 @@ const projects = [
           "en": "Living room",
           "tr": "Salon",
           "el": "Σαλόνι"
-        }
+        },
+        "small": "img/thumbs/aglavrou/living-tv.jpg"
       },
       {
         "src": "img/projects/aglavrou/bedroom-1.jpg",
@@ -613,7 +652,8 @@ const projects = [
           "en": "Bedroom",
           "tr": "Yatak odası",
           "el": "Υπνοδωμάτιο"
-        }
+        },
+        "small": "img/thumbs/aglavrou/bedroom-1.jpg"
       },
       {
         "src": "img/projects/aglavrou/bedroom-2.jpg",
@@ -621,7 +661,8 @@ const projects = [
           "en": "Bedroom",
           "tr": "Yatak odası",
           "el": "Υπνοδωμάτιο"
-        }
+        },
+        "small": "img/thumbs/aglavrou/bedroom-2.jpg"
       },
       {
         "src": "img/projects/aglavrou/balcony.jpg",
@@ -629,7 +670,8 @@ const projects = [
           "en": "Balcony",
           "tr": "Balkon",
           "el": "Μπαλκόνι"
-        }
+        },
+        "small": "img/thumbs/aglavrou/balcony.jpg"
       },
       {
         "src": "img/projects/aglavrou/balcony-street.jpg",
@@ -637,14 +679,16 @@ const projects = [
           "en": "Balcony",
           "tr": "Balkon",
           "el": "Μπαλκόνι"
-        }
+        },
+        "small": "img/thumbs/aglavrou/balcony-street.jpg"
       }
     ],
     "intro": {
       "en": "A Falcon renovation in Koukaki, Athens. The project is complete and sold out.",
       "tr": "Atina'nın Koukaki semtinde bir Falcon renovasyonu. Proje tamamlandı ve tümü satıldı.",
       "el": "Ανακαίνιση της Falcon στο Κουκάκι, στην Αθήνα. Το έργο έχει ολοκληρωθεί και έχει πουληθεί."
-    }
+    },
+    "imageSmall": "img/thumbs/aglavrou/living-room.jpg"
   },
   {
     "order": 50,
@@ -668,7 +712,8 @@ const projects = [
           "en": "Living room",
           "tr": "Salon",
           "el": "Σαλόνι"
-        }
+        },
+        "small": "img/thumbs/victoria/01-living-room.jpg"
       },
       {
         "src": "img/projects/victoria/02-living-dining.jpg",
@@ -676,7 +721,8 @@ const projects = [
           "en": "Living and dining area",
           "tr": "Salon ve yemek alanı",
           "el": "Σαλόνι και τραπεζαρία"
-        }
+        },
+        "small": "img/thumbs/victoria/02-living-dining.jpg"
       },
       {
         "src": "img/projects/victoria/03-living-room.jpg",
@@ -684,7 +730,8 @@ const projects = [
           "en": "Living room",
           "tr": "Salon",
           "el": "Σαλόνι"
-        }
+        },
+        "small": "img/thumbs/victoria/03-living-room.jpg"
       },
       {
         "src": "img/projects/victoria/04-living-balcony-door.jpg",
@@ -692,7 +739,8 @@ const projects = [
           "en": "Living room",
           "tr": "Salon",
           "el": "Σαλόνι"
-        }
+        },
+        "small": "img/thumbs/victoria/04-living-balcony-door.jpg"
       },
       {
         "src": "img/projects/victoria/05-kitchen.jpg",
@@ -700,7 +748,8 @@ const projects = [
           "en": "Kitchen",
           "tr": "Mutfak",
           "el": "Κουζίνα"
-        }
+        },
+        "small": "img/thumbs/victoria/05-kitchen.jpg"
       },
       {
         "src": "img/projects/victoria/06-bedroom-1.jpg",
@@ -708,7 +757,8 @@ const projects = [
           "en": "Bedroom",
           "tr": "Yatak odası",
           "el": "Υπνοδωμάτιο"
-        }
+        },
+        "small": "img/thumbs/victoria/06-bedroom-1.jpg"
       },
       {
         "src": "img/projects/victoria/07-bedroom-2.jpg",
@@ -716,7 +766,8 @@ const projects = [
           "en": "Bedroom",
           "tr": "Yatak odası",
           "el": "Υπνοδωμάτιο"
-        }
+        },
+        "small": "img/thumbs/victoria/07-bedroom-2.jpg"
       },
       {
         "src": "img/projects/victoria/08-bedroom-2-wardrobe.jpg",
@@ -724,7 +775,8 @@ const projects = [
           "en": "Bedroom",
           "tr": "Yatak odası",
           "el": "Υπνοδωμάτιο"
-        }
+        },
+        "small": "img/thumbs/victoria/08-bedroom-2-wardrobe.jpg"
       },
       {
         "src": "img/projects/victoria/09-bathroom.jpg",
@@ -732,7 +784,8 @@ const projects = [
           "en": "Bathroom",
           "tr": "Banyo",
           "el": "Μπάνιο"
-        }
+        },
+        "small": "img/thumbs/victoria/09-bathroom.jpg"
       },
       {
         "src": "img/projects/victoria/10-hallway.jpg",
@@ -740,7 +793,8 @@ const projects = [
           "en": "Hallway",
           "tr": "Koridor",
           "el": "Διάδρομος"
-        }
+        },
+        "small": "img/thumbs/victoria/10-hallway.jpg"
       },
       {
         "src": "img/projects/victoria/11-entrance.jpg",
@@ -748,7 +802,8 @@ const projects = [
           "en": "Entrance hall",
           "tr": "Giriş holü",
           "el": "Χολ εισόδου"
-        }
+        },
+        "small": "img/thumbs/victoria/11-entrance.jpg"
       },
       {
         "src": "img/projects/victoria/12-balcony.jpg",
@@ -756,14 +811,16 @@ const projects = [
           "en": "Balcony",
           "tr": "Balkon",
           "el": "Μπαλκόνι"
-        }
+        },
+        "small": "img/thumbs/victoria/12-balcony.jpg"
       }
     ],
     "intro": {
       "en": "An apartment renovated by Falcon. The renovation is complete.",
       "tr": "Falcon tarafından yenilenen bir daire. Renovasyon tamamlandı.",
       "el": "Διαμέρισμα που ανακαίνισε η Falcon. Η ανακαίνιση έχει ολοκληρωθεί."
-    }
+    },
+    "imageSmall": "img/thumbs/victoria/01-living-room.jpg"
   },
   {
     "order": 60,
@@ -783,14 +840,15 @@ const projects = [
     "videos": [
       {
         "youtube": "9aktMl1escA",
-        "thumb": "img/projects/ano-patisia-1/video-9aktMl1escA.jpg"
+        "thumb": "img/thumbs/ano-patisia-1/video-9aktMl1escA.jpg"
       }
     ],
     "intro": {
       "en": "A Golden Visa property delivered by Falcon. The project is complete and sold.",
       "tr": "Falcon tarafından teslim edilen bir Golden Visa mülkü. Proje tamamlandı ve satıldı.",
       "el": "Ακίνητο Golden Visa που παρέδωσε η Falcon. Το έργο έχει ολοκληρωθεί και έχει πουληθεί."
-    }
+    },
+    "imageSmall": "img/thumbs/ano-patisia-1/video-9aktMl1escA.jpg"
   },
   {
     "order": 70,
@@ -810,14 +868,15 @@ const projects = [
     "videos": [
       {
         "youtube": "AJryoC7JIyQ",
-        "thumb": "img/projects/ano-patisia-2/video-AJryoC7JIyQ.jpg"
+        "thumb": "img/thumbs/ano-patisia-2/video-AJryoC7JIyQ.jpg"
       }
     ],
     "intro": {
       "en": "A Golden Visa property delivered by Falcon. The project is complete and sold.",
       "tr": "Falcon tarafından teslim edilen bir Golden Visa mülkü. Proje tamamlandı ve satıldı.",
       "el": "Ακίνητο Golden Visa που παρέδωσε η Falcon. Το έργο έχει ολοκληρωθεί και έχει πουληθεί."
-    }
+    },
+    "imageSmall": "img/thumbs/ano-patisia-2/video-AJryoC7JIyQ.jpg"
   },
   {
     "order": 80,
@@ -837,13 +896,14 @@ const projects = [
     "videos": [
       {
         "youtube": "2dhsR0HNrTo",
-        "thumb": "img/projects/kallithea-1/video-2dhsR0HNrTo.jpg"
+        "thumb": "img/thumbs/kallithea-1/video-2dhsR0HNrTo.jpg"
       }
     ],
     "intro": {
       "en": "A Golden Visa property delivered by Falcon. The project is complete and sold.",
       "tr": "Falcon tarafından teslim edilen bir Golden Visa mülkü. Proje tamamlandı ve satıldı.",
       "el": "Ακίνητο Golden Visa που παρέδωσε η Falcon. Το έργο έχει ολοκληρωθεί και έχει πουληθεί."
-    }
+    },
+    "imageSmall": "img/thumbs/kallithea-1/video-2dhsR0HNrTo.jpg"
   }
 ];

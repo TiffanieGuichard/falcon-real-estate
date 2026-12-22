@@ -57,6 +57,13 @@ function youtubeId(text) {
   return m ? m[1] : null;
 }
 
+// img/projects/x/photo.jpg -> img/thumbs/x/photo.jpg, if that small copy exists.
+function small(src) {
+  if (typeof src !== 'string' || !src.startsWith('img/projects/')) return null;
+  const s = 'img/thumbs/' + src.slice('img/projects/'.length);
+  return fs.existsSync(path.join(root, s)) ? s : null;
+}
+
 const errors = [];
 const projects = fs.readdirSync(folder)
   .filter(f => f.endsWith('.json'))
@@ -103,9 +110,14 @@ const projects = fs.readdirSync(folder)
         unit: String(u.unit ?? ''),
       }));
     }
-    for (const f of [p.image, ...(p.gallery || []).map(g => g.src)]) {
+    for (const f of [p.image, ...(p.gallery || []).map(g => g.src), ...(p.videos || []).map(v => v.thumb)]) {
       if (f && !fs.existsSync(path.join(root, f))) errors.push(`${file}: picture not found: ${f}`);
     }
+    // Small copies (made by the GitHub Action) for cards and thumbnails.
+    const imageSmall = small(p.image);
+    if (imageSmall) p.imageSmall = imageSmall;
+    (p.gallery || []).forEach(g => { const s = small(g.src); if (s) g.small = s; });
+    (p.videos || []).forEach(v => { const s = small(v.thumb); if (s) v.thumb = s; });
     return p;
   })
   .filter(Boolean)
