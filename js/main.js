@@ -185,10 +185,15 @@ document.addEventListener('DOMContentLoaded', () => {
   const burger = document.querySelector('.hamburger');
   const nav = document.getElementById('main-nav');
   if (burger && nav) {
-    burger.addEventListener('click', () => {
-      const open = nav.classList.toggle('show');
+    const setMenu = open => {
+      nav.classList.toggle('show', open);
       burger.setAttribute('aria-expanded', open);
       document.body.classList.toggle('menu-open', open);
+    };
+    burger.addEventListener('click', () => setMenu(!nav.classList.contains('show')));
+    // The Esc key closes the menu and puts the keyboard focus back on the button.
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && nav.classList.contains('show')) { setMenu(false); burger.focus(); }
     });
   }
 
