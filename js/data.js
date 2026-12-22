@@ -836,7 +836,7 @@ const projects = [
       "el": "Άνω Πατήσια, Αθήνα"
     },
     "status": "soldout",
-    "image": "img/projects/ano-patisia-1/video-9aktMl1escA.jpg",
+    "image": "img/projects/ano-patisia-1/cover.jpg",
     "videos": [
       {
         "youtube": "9aktMl1escA",
@@ -848,7 +848,7 @@ const projects = [
       "tr": "Falcon tarafından teslim edilen bir Golden Visa mülkü. Proje tamamlandı ve satıldı.",
       "el": "Ακίνητο Golden Visa που παρέδωσε η Falcon. Το έργο έχει ολοκληρωθεί και έχει πουληθεί."
     },
-    "imageSmall": "img/thumbs/ano-patisia-1/video-9aktMl1escA.jpg"
+    "imageSmall": "img/thumbs/ano-patisia-1/cover.jpg"
   },
   {
     "order": 70,
@@ -864,7 +864,7 @@ const projects = [
       "el": "Άνω Πατήσια, Αθήνα"
     },
     "status": "soldout",
-    "image": "img/projects/ano-patisia-2/video-AJryoC7JIyQ.jpg",
+    "image": "img/projects/ano-patisia-2/cover.jpg",
     "videos": [
       {
         "youtube": "AJryoC7JIyQ",
@@ -876,7 +876,7 @@ const projects = [
       "tr": "Falcon tarafından teslim edilen bir Golden Visa mülkü. Proje tamamlandı ve satıldı.",
       "el": "Ακίνητο Golden Visa που παρέδωσε η Falcon. Το έργο έχει ολοκληρωθεί και έχει πουληθεί."
     },
-    "imageSmall": "img/thumbs/ano-patisia-2/video-AJryoC7JIyQ.jpg"
+    "imageSmall": "img/thumbs/ano-patisia-2/cover.jpg"
   },
   {
     "order": 80,
@@ -892,7 +892,7 @@ const projects = [
       "el": "Καλλιθέα, Αθήνα"
     },
     "status": "soldout",
-    "image": "img/projects/kallithea-1/video-2dhsR0HNrTo.jpg",
+    "image": "img/projects/kallithea-1/cover.jpg",
     "videos": [
       {
         "youtube": "2dhsR0HNrTo",
@@ -904,6 +904,6 @@ const projects = [
       "tr": "Falcon tarafından teslim edilen bir Golden Visa mülkü. Proje tamamlandı ve satıldı.",
       "el": "Ακίνητο Golden Visa που παρέδωσε η Falcon. Το έργο έχει ολοκληρωθεί και έχει πουληθεί."
     },
-    "imageSmall": "img/thumbs/kallithea-1/video-2dhsR0HNrTo.jpg"
+    "imageSmall": "img/thumbs/kallithea-1/cover.jpg"
   }
 ];
