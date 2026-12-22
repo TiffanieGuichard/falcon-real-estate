@@ -192,6 +192,9 @@ document.addEventListener('DOMContentLoaded', () => {
   const render = () => {
     main.innerHTML = project ? projectPageHtml(project) : notFoundHtml();
     document.title = (project ? tr(project.name) : t('project.notfound')) + ' – Falcon Real Estate';
+    // The search-engine description of this page: the project's own short text.
+    const text = project && (tr(project.intro) || tr(project.summary));
+    if (text) document.querySelector('meta[name="description"]').content = text.length > 160 ? text.slice(0, 157) + '…' : text;
   };
 
   // Clicking a small photo shows it as the big one.

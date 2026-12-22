@@ -1,4 +1,5 @@
-// Builds js/data.js from the project files in content/projects/.
+// Builds js/data.js from the project files in content/projects/,
+// and sitemap.xml (the list of pages for search engines).
 //
 // Run it after changing a project file by hand:
 //     node scripts/build-data.js
@@ -14,6 +15,11 @@ const path = require('path');
 const root = path.join(__dirname, '..');
 const folder = path.join(root, 'content', 'projects');
 const output = path.join(root, 'js', 'data.js');
+const sitemapFile = path.join(root, 'sitemap.xml');
+
+// The website's address. Used only in sitemap.xml (the list of pages for
+// search engines). Change it here if the domain ever changes.
+const SITE = 'https://falconre.gr/';
 
 // Remove empty values so the website hides those parts instead of
 // showing blanks. A translated text with no language filled in counts
@@ -122,3 +128,20 @@ const header = `// ============================================================
 `;
 fs.writeFileSync(output, header + 'const projects = ' + JSON.stringify(projects, null, 2) + ';\n');
 console.log(`js/data.js written: ${projects.length} projects (${ids.join(', ')})`);
+
+// sitemap.xml: every page in English, Greek and Turkish.
+const pages = ['', 'projects.html', ...ids.map(id => 'project.html?id=' + encodeURIComponent(id)),
+  'visa.html', 'about.html', 'contact.html', 'privacy.html'];
+const xml = text => text.replace(/&/g, '&amp;');
+const withLang = (page, lang) => SITE + page + (lang === 'en' ? '' : (page.includes('?') ? '&' : '?') + 'lang=' + lang);
+const entries = pages.flatMap(page => ['en', 'el', 'tr'].map(lang => `  <url>
+    <loc>${xml(withLang(page, lang))}</loc>
+${['en', 'el', 'tr'].map(l => `    <xhtml:link rel="alternate" hreflang="${l}" href="${xml(withLang(page, l))}"/>`).join('\n')}
+  </url>`));
+fs.writeFileSync(sitemapFile, `<?xml version="1.0" encoding="UTF-8"?>
+<!-- Made automatically by scripts/build-data.js. Do not edit. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+${entries.join('\n')}
+</urlset>
+`);
+console.log(`sitemap.xml written: ${pages.length} pages × 3 languages`);

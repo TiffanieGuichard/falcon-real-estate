@@ -17,6 +17,7 @@ Plain HTML, CSS and JavaScript. No build step. Open `index.html` in a browser to
 | `about.html` | About |
 | `contact.html` | Contact form and details |
 | `privacy.html` | Privacy policy |
+| `404.html` | "Page not found" (GitHub Pages shows it for any missing address) |
 
 ## Common edits
 
@@ -24,6 +25,14 @@ Plain HTML, CSS and JavaScript. No build step. Open `index.html` in a browser to
 - **Add or change a project:** see [content/README.md](content/README.md). Each project is a file in `content/projects/`; `js/data.js` is built from them (don't edit it by hand). After changing a project file by hand, run `node scripts/build-data.js`. On GitHub this runs by itself.
 - **Text in all languages (English, Turkish, Greek):** `js/i18n.js`. The English text also appears in the HTML files, so update both.
 - **Colors and fonts:** the variables at the top of `css/style.css`.
+
+## Search engines and link previews
+
+- `sitemap.xml` lists every page in the three languages. It is made by `node scripts/build-data.js` (on GitHub, automatically), so new projects are added to it without anything else to do.
+- `robots.txt` lets search engines read the site and points them to the sitemap.
+- Each page's `<head>` has the preview shown when a link is shared on WhatsApp, Facebook and so on (`og:` tags, picture `img/brand/share.jpg`), and the links between the three language versions (`hreflang`).
+- All of these use the address **https://falconre.gr/**. The preview picture only appears once falconre.gr points to this site. If the address ever changes, search the project for `falconre.gr` and replace it (in the HTML files, `robots.txt` and `SITE` in `scripts/build-data.js`), then run the build script.
+- The home page has a block of company facts for Google (`application/ld+json` in `index.html`). Keep it in step with `js/config.js` and the footer.
 
 ## Languages
 

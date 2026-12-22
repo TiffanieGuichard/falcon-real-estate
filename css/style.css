@@ -651,3 +651,12 @@ h3 { font-size: 1.5rem; }
 }
 
 .listings-wrap { padding: clamp(3rem, 6vw, 5rem) 0 clamp(4rem, 8vw, 7rem); }
+
+/* "Skip to content": hidden until a keyboard user presses Tab. */
+.skip-link {
+  position: absolute; left: 1rem; top: -4rem; z-index: 1000;
+  padding: 0.75rem 1.25rem; background: var(--gold); color: var(--navy);
+  font-weight: 600; text-decoration: none; border-radius: var(--radius);
+}
+.skip-link:focus { top: 1rem; }
+main:focus { outline: none; }

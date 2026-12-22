@@ -5,6 +5,7 @@
 const I18N = {
   en: {
     'menu.label': 'Menu',
+    'skip': 'Skip to content',
     'nav.home': 'Home',
     'nav.projects': 'Projects',
     'nav.visa': 'Golden Visa',
@@ -15,6 +16,9 @@ const I18N = {
     'title.projects': 'Projects',
     'title.visa': 'Golden Visa',
     'title.privacy': 'Privacy',
+    'title.notfound': 'Page not found',
+    'notfound.title': 'Page not found',
+    'notfound.text': "This page doesn't exist or has moved. You can find our projects here:",
     'privacy.title': 'Privacy policy',
     'privacy.updated': 'Last updated: December 2026',
     'privacy.who.t': 'Who is responsible',
@@ -190,6 +194,7 @@ const I18N = {
 
   tr: {
     'menu.label': 'Menü',
+    'skip': 'İçeriğe geç',
     'nav.home': 'Ana Sayfa',
     'nav.projects': 'Projeler',
     'nav.visa': 'Altın Vize',
@@ -200,6 +205,9 @@ const I18N = {
     'title.projects': 'Projeler',
     'title.visa': 'Altın Vize',
     'title.privacy': 'Gizlilik',
+    'title.notfound': 'Sayfa bulunamadı',
+    'notfound.title': 'Sayfa bulunamadı',
+    'notfound.text': 'Bu sayfa yok ya da taşındı. Projelerimizi burada bulabilirsiniz:',
     'privacy.title': 'Gizlilik politikası',
     'privacy.updated': 'Son güncelleme: Aralık 2026',
     'privacy.who.t': 'Sorumlu kim',
@@ -375,6 +383,7 @@ const I18N = {
 
   el: {
     'menu.label': 'Μενού',
+    'skip': 'Μετάβαση στο περιεχόμενο',
     'nav.home': 'Αρχική',
     'nav.projects': 'Έργα',
     'nav.visa': 'Golden Visa',
@@ -385,6 +394,9 @@ const I18N = {
     'title.projects': 'Έργα',
     'title.visa': 'Golden Visa',
     'title.privacy': 'Απόρρητο',
+    'title.notfound': 'Η σελίδα δεν βρέθηκε',
+    'notfound.title': 'Η σελίδα δεν βρέθηκε',
+    'notfound.text': 'Αυτή η σελίδα δεν υπάρχει ή έχει μετακινηθεί. Δείτε τα έργα μας εδώ:',
     'privacy.title': 'Πολιτική απορρήτου',
     'privacy.updated': 'Τελευταία ενημέρωση: Δεκέμβριος 2026',
     'privacy.who.t': 'Ποιος είναι υπεύθυνος',
