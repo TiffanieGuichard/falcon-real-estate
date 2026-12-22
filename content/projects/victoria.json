@@ -11,6 +11,12 @@
     "tr": "Victoria, Atina",
     "el": "Βικτώρια, Αθήνα"
   },
+  "summary": {
+    "en": "1 apartment",
+    "tr": "1 daire",
+    "el": "1 διαμέρισμα"
+  },
+  "completion": "2024",
   "status": "completed",
   "image": "img/projects/victoria/01-living-room.jpg",
   "gallery": [

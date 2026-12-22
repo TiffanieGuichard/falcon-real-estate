@@ -4,13 +4,19 @@
   "name": {
     "en": "Gripari 52",
     "tr": "Gripari 52",
-    "el": "Γριπάρη 52"
+    "el": "Γρυπάρη 52"
   },
   "area": {
     "en": "Kallithea, Athens",
     "tr": "Kallithea, Atina",
     "el": "Καλλιθέα, Αθήνα"
   },
+  "summary": {
+    "en": "1 apartment",
+    "tr": "1 daire",
+    "el": "1 διαμέρισμα"
+  },
+  "completion": "2025",
   "status": "soldout",
   "image": "img/projects/kallithea-1/cover.jpg",
   "videos": [

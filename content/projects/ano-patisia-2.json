@@ -2,15 +2,21 @@
   "order": 70,
   "id": "ano-patisia-2",
   "name": {
-    "en": "Garden apartment in Ano Patisia",
-    "tr": "Ano Patisia'da bahçeli daire",
-    "el": "Διαμέρισμα με κήπο στα Άνω Πατήσια"
+    "en": "Tsiller 30",
+    "tr": "Tsiller 30",
+    "el": "Τσίλλερ 30"
   },
   "area": {
     "en": "Ano Patisia, Athens",
     "tr": "Ano Patisia, Atina",
     "el": "Άνω Πατήσια, Αθήνα"
   },
+  "summary": {
+    "en": "2 apartments",
+    "tr": "2 daire",
+    "el": "2 διαμερίσματα"
+  },
+  "completion": "2025",
   "status": "soldout",
   "image": "img/projects/ano-patisia-2/cover.jpg",
   "videos": [

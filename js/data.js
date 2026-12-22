@@ -339,6 +339,17 @@ const projects = [
       "tr": "Asklipiou 46",
       "el": "Ασκληπιού 46"
     },
+    "area": {
+      "en": "Neapoli, Athens",
+      "tr": "Neapoli, Atina",
+      "el": "Νεάπολη, Αθήνα"
+    },
+    "summary": {
+      "en": "1 apartment",
+      "tr": "1 daire",
+      "el": "1 διαμέρισμα"
+    },
+    "completion": "2024",
     "status": "soldout",
     "image": "img/projects/asklipiou-46/01-living-kitchen.jpg",
     "gallery": [
@@ -473,13 +484,19 @@ const projects = [
     "name": {
       "en": "Gazias 1",
       "tr": "Gazias 1",
-      "el": "Gazias 1"
+      "el": "Γαζίας 1"
     },
     "area": {
       "en": "Ilisia, Athens",
       "tr": "Ilisia, Atina",
       "el": "Ιλίσια, Αθήνα"
     },
+    "summary": {
+      "en": "1 apartment",
+      "tr": "1 daire",
+      "el": "1 διαμέρισμα"
+    },
+    "completion": "2024",
     "status": "soldout",
     "image": "img/projects/gazias-1/01-living-dining.jpg",
     "gallery": [
@@ -621,6 +638,12 @@ const projects = [
       "tr": "Koukaki, Atina",
       "el": "Κουκάκι, Αθήνα"
     },
+    "summary": {
+      "en": "1 apartment",
+      "tr": "1 daire",
+      "el": "1 διαμέρισμα"
+    },
+    "completion": "2025",
     "status": "soldout",
     "image": "img/projects/aglavrou/living-room.jpg",
     "gallery": [
@@ -708,6 +731,12 @@ const projects = [
       "tr": "Victoria, Atina",
       "el": "Βικτώρια, Αθήνα"
     },
+    "summary": {
+      "en": "1 apartment",
+      "tr": "1 daire",
+      "el": "1 διαμέρισμα"
+    },
+    "completion": "2024",
     "status": "completed",
     "image": "img/projects/victoria/01-living-room.jpg",
     "gallery": [
@@ -840,6 +869,7 @@ const projects = [
       "tr": "Ano Patisia, Atina",
       "el": "Άνω Πατήσια, Αθήνα"
     },
+    "completion": "2025",
     "status": "soldout",
     "image": "img/projects/ano-patisia-1/cover.jpg",
     "videos": [
@@ -859,15 +889,21 @@ const projects = [
     "order": 70,
     "id": "ano-patisia-2",
     "name": {
-      "en": "Garden apartment in Ano Patisia",
-      "tr": "Ano Patisia'da bahçeli daire",
-      "el": "Διαμέρισμα με κήπο στα Άνω Πατήσια"
+      "en": "Tsiller 30",
+      "tr": "Tsiller 30",
+      "el": "Τσίλλερ 30"
     },
     "area": {
       "en": "Ano Patisia, Athens",
       "tr": "Ano Patisia, Atina",
       "el": "Άνω Πατήσια, Αθήνα"
     },
+    "summary": {
+      "en": "2 apartments",
+      "tr": "2 daire",
+      "el": "2 διαμερίσματα"
+    },
+    "completion": "2025",
     "status": "soldout",
     "image": "img/projects/ano-patisia-2/cover.jpg",
     "videos": [
@@ -889,13 +925,19 @@ const projects = [
     "name": {
       "en": "Gripari 52",
       "tr": "Gripari 52",
-      "el": "Γριπάρη 52"
+      "el": "Γρυπάρη 52"
     },
     "area": {
       "en": "Kallithea, Athens",
       "tr": "Kallithea, Atina",
       "el": "Καλλιθέα, Αθήνα"
     },
+    "summary": {
+      "en": "1 apartment",
+      "tr": "1 daire",
+      "el": "1 διαμέρισμα"
+    },
+    "completion": "2025",
     "status": "soldout",
     "image": "img/projects/kallithea-1/cover.jpg",
     "videos": [

@@ -6,6 +6,17 @@
     "tr": "Asklipiou 46",
     "el": "Ασκληπιού 46"
   },
+  "area": {
+    "en": "Neapoli, Athens",
+    "tr": "Neapoli, Atina",
+    "el": "Νεάπολη, Αθήνα"
+  },
+  "summary": {
+    "en": "1 apartment",
+    "tr": "1 daire",
+    "el": "1 διαμέρισμα"
+  },
+  "completion": "2024",
   "status": "soldout",
   "image": "img/projects/asklipiou-46/01-living-kitchen.jpg",
   "gallery": [

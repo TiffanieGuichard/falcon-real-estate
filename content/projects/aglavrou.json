@@ -11,6 +11,12 @@
     "tr": "Koukaki, Atina",
     "el": "Κουκάκι, Αθήνα"
   },
+  "summary": {
+    "en": "1 apartment",
+    "tr": "1 daire",
+    "el": "1 διαμέρισμα"
+  },
+  "completion": "2025",
   "status": "soldout",
   "image": "img/projects/aglavrou/living-room.jpg",
   "gallery": [
