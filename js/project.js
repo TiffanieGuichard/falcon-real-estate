@@ -197,6 +197,13 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const render = () => {
     main.innerHTML = project ? projectPageHtml(project) : notFoundHtml();
+    if (!project && !document.querySelector('meta[name="robots"]')) {
+      // An unknown project address: tell search engines not to list it.
+      const robots = document.createElement('meta');
+      robots.name = 'robots';
+      robots.content = 'noindex';
+      document.head.appendChild(robots);
+    }
     document.title = (project ? tr(project.name) : t('project.notfound')) + ' – Falcon Real Estate';
     // The search-engine description of this page: the project's own short text.
     const text = project && (tr(project.intro) || tr(project.summary));

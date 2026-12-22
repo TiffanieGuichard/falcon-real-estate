@@ -668,3 +668,7 @@ main:focus { outline: none; }
 /* Project pages: keep a screen's height free while the projects are drawn,
    so the footer doesn't jump down. */
 #project-page:empty, #project-list:empty { min-height: 100vh; }
+
+/* Phones and tablets: room under the footer so the WhatsApp button
+   doesn't cover the company details. */
+@media (max-width: 860px) { .footer-bottom { padding-bottom: 5.5rem; } }
