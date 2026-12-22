@@ -19,7 +19,7 @@ Only **id**, **name**, **status** and **one photo** are required. Anything left 
 | `published` | Untick to hide the project without deleting it. |
 | `order` | Position in the list; smaller numbers come first. Sold-out projects always come after the others. |
 | `name`, `area`, `summary` | Text in English (`en`), Greek (`el`) and Turkish (`tr`). If a language is empty, the site shows English. |
-| `status` | `renovation` (under renovation), `completed` (finished, for sale), `soldout` (sold out). |
+| `status` | `renovation` (under renovation), `completed` (finished, for sale), `soldout` (sold; shown as "Sold"). |
 | `completion` | Year finished or expected, e.g. `2026`. |
 | `image` | Main photo on the project card. If empty, the first gallery photo is used. |
 | `renders` | Tick when the pictures are computer renders, not real photos. |

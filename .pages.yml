@@ -58,7 +58,7 @@ content:
           values:
             - { value: renovation, label: "Under renovation" }
             - { value: completed, label: "Completed (for sale)" }
-            - { value: soldout, label: "Sold out" }
+            - { value: soldout, label: "Sold" }
       - name: completion
         label: "Year finished (or expected)"
         type: string

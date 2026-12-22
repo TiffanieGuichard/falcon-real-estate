@@ -672,3 +672,6 @@ main:focus { outline: none; }
 /* Phones and tablets: room under the footer so the WhatsApp button
    doesn't cover the company details. */
 @media (max-width: 860px) { .footer-bottom { padding-bottom: 5.5rem; } }
+
+/* Headings: modern numbers, so "Gazias 1" doesn't read as "Gazias I". */
+h1, h2, h3, .card-title, .feature-num { font-variant-numeric: lining-nums; }

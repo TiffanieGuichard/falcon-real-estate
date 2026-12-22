@@ -461,8 +461,8 @@ const projects = [
       }
     ],
     "intro": {
-      "en": "An apartment renovated by Falcon and sold fully furnished. The project is complete and sold out.",
-      "tr": "Falcon tarafından yenilenen ve tam eşyalı olarak satılan bir daire. Proje tamamlandı ve tümü satıldı.",
+      "en": "An apartment renovated by Falcon and sold fully furnished. The project is complete and sold.",
+      "tr": "Falcon tarafından yenilenen ve tam eşyalı olarak satılan bir daire. Proje tamamlandı ve satıldı.",
       "el": "Διαμέρισμα που ανακαίνισε η Falcon και πουλήθηκε πλήρως επιπλωμένο. Το έργο έχει ολοκληρωθεί και έχει πουληθεί."
     },
     "imageSmall": "img/thumbs/asklipiou-46/01-living-kitchen.jpg"
@@ -597,8 +597,8 @@ const projects = [
       }
     ],
     "intro": {
-      "en": "An apartment renovated by Falcon and sold fully furnished. The project is complete and sold out.",
-      "tr": "Falcon tarafından yenilenen ve tam eşyalı olarak satılan bir daire. Proje tamamlandı ve tümü satıldı.",
+      "en": "An apartment renovated by Falcon and sold fully furnished. The project is complete and sold.",
+      "tr": "Falcon tarafından yenilenen ve tam eşyalı olarak satılan bir daire. Proje tamamlandı ve satıldı.",
       "el": "Διαμέρισμα που ανακαίνισε η Falcon και πουλήθηκε πλήρως επιπλωμένο. Το έργο έχει ολοκληρωθεί και έχει πουληθεί."
     },
     "imageSmall": "img/thumbs/gazias-1/01-living-dining.jpg"
@@ -684,8 +684,8 @@ const projects = [
       }
     ],
     "intro": {
-      "en": "A Falcon renovation in Koukaki, Athens. The project is complete and sold out.",
-      "tr": "Atina'nın Koukaki semtinde bir Falcon renovasyonu. Proje tamamlandı ve tümü satıldı.",
+      "en": "A Falcon renovation in Koukaki, Athens. The project is complete and sold.",
+      "tr": "Atina'nın Koukaki semtinde bir Falcon renovasyonu. Proje tamamlandı ve satıldı.",
       "el": "Ανακαίνιση της Falcon στο Κουκάκι, στην Αθήνα. Το έργο έχει ολοκληρωθεί και έχει πουληθεί."
     },
     "imageSmall": "img/thumbs/aglavrou/living-room.jpg"
