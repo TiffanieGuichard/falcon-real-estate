@@ -214,8 +214,17 @@ document.addEventListener('DOMContentLoaded', () => {
   main.addEventListener('click', e => {
     const play = e.target.closest('.video-play');
     if (play) {
+      const videoId = encodeURIComponent(play.dataset.youtube);
+      // A page opened straight from the computer (file://) has no web address,
+      // and YouTube refuses to play inside it (error 153): open YouTube instead.
+      if (location.protocol === 'file:') {
+        window.open('https://www.youtube.com/watch?v=' + videoId, '_blank', 'noopener');
+        return;
+      }
       const frame = document.createElement('iframe');
-      frame.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(play.dataset.youtube) + '?autoplay=1&rel=0';
+      // YouTube needs to know which site the player is on, or it shows error 153.
+      frame.referrerPolicy = 'strict-origin-when-cross-origin';
+      frame.src = 'https://www.youtube-nocookie.com/embed/' + videoId + '?autoplay=1&rel=0&playsinline=1';
       frame.title = play.getAttribute('aria-label');
       frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
       frame.allowFullscreen = true;
