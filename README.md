@@ -40,6 +40,8 @@ Visitors switch between EN, TR and EL in the menu, and the choice is remembered.
 
 ## Contact form setup
 
+Until a Formspree form ID is set, pressing *Send* opens the visitor's email app with the message already written to the email in `js/config.js`, so no enquiry is lost. With Formspree the message is sent straight from the page.
+
 1. Create a free account at https://formspree.io and make a new form.
 2. Copy the form ID (the part after `/f/`) into `formspreeId` in `js/config.js`.
 3. Send a test message from the live site and confirm it arrives.

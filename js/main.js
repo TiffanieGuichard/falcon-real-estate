@@ -88,7 +88,11 @@ function fillContactDetails() {
     const value = (SITE[key] || '').trim();
     if (!value) { el.hidden = true; return; }
     const link = el.matches('a') ? el : el.querySelector('a');
-    if (link && hrefFor[key]) link.href = hrefFor[key](value);
+    if (link && hrefFor[key]) {
+      link.href = hrefFor[key](value);
+      // WhatsApp and Google Maps open in a new tab.
+      if (key === 'whatsapp' || key === 'address') { link.target = '_blank'; link.rel = 'noopener'; }
+    }
     const text = el.querySelector('[data-value]');
     if (text) text.textContent = value;
   });
@@ -135,9 +139,22 @@ function setupContactForm() {
     event.preventDefault();
     form.querySelector('[name="Language"]').value = currentLang();
 
+    // No Formspree form yet: open the visitor's email app with the message
+    // already written, so no enquiry is lost.
     if (!SITE.formspreeId) {
-      console.warn('Contact form is not set up yet: add your formspreeId in js/config.js');
-      showStatus('form.error', 'error');
+      if (!SITE.email) { showStatus('form.error', 'error'); return; }
+      const v = name => (form.querySelector(`[name="${name}"]`).value || '').trim();
+      const body = [
+        v('Message'), '',
+        v('First Name') + ' ' + v('Last Name'),
+        v('email'), v('Phone'),
+        v('Project') ? 'Project: ' + v('Project') : '',
+        'Interest: ' + v('Interest'),
+      ].filter((line, i) => line || i === 1).join('\n');
+      location.href = 'mailto:' + SITE.email +
+        '?subject=' + encodeURIComponent('Falcon Real Estate website' + (v('Project') ? ' – ' + v('Project') : '')) +
+        '&body=' + encodeURIComponent(body);
+      showStatus('form.mailto', 'success');
       return;
     }
 
