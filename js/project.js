@@ -58,23 +58,27 @@ function videosHtml(p) {
 
 function unitsTableHtml(p) {
   const showStatus = p.units.some(u => u.status);
-  const area = n => (n == null ? '–' : formatNumber(n));
+  const area = n => (n == null ? '–' : formatNumber(n) + '&nbsp;m²');
+  // data-label is shown next to each value when the table turns into cards on phones.
+  const cell = (key, html, cls = '') =>
+    `<td${cls ? ` class="${cls}"` : ''} data-label="${escapeHtml(t(key))}">${html}</td>`;
   const rows = p.units.map(u => `
     <tr>
-      <th scope="row">${escapeHtml(u.unit)}</th>
-      <td>${escapeHtml(t('floor.' + u.floor))}</td>
-      <td>${u.bedrooms} / ${u.bathrooms}</td>
-      <td>${area(u.indoor)}</td>
-      <td>${area(u.veranda)}</td>
-      <td>${area(u.total)}</td>
-      <td class="unit-price">${formatPrice(p, u)}</td>
-      ${showStatus ? `<td>${u.status ? escapeHtml(t('unitstatus.' + u.status)) : '–'}</td>` : ''}
-      <td><a class="unit-ask" href="contact.html?project=${encodeURIComponent(p.id)}&unit=${encodeURIComponent(u.unit)}">${escapeHtml(t('unit.ask'))} →</a></td>
+      <th scope="row"><span class="unit-label">${escapeHtml(t('unit.no'))}</span> ${escapeHtml(u.unit)}</th>
+      ${cell('unit.floor', escapeHtml(t('floor.' + u.floor)))}
+      ${cell('unit.rooms', `${u.bedrooms} / ${u.bathrooms}`)}
+      ${cell('unit.indoor', area(u.indoor))}
+      ${cell('unit.veranda', area(u.veranda))}
+      ${cell('unit.total', area(u.total))}
+      ${cell('unit.price', formatPrice(p, u), 'unit-price')}
+      ${showStatus ? cell('unit.status', u.status ? escapeHtml(t('unitstatus.' + u.status)) : '–') : ''}
+      <td class="unit-ask-cell"><a class="unit-ask" href="contact.html?project=${encodeURIComponent(p.id)}&unit=${encodeURIComponent(u.unit)}">${escapeHtml(t('unit.ask'))} →</a></td>
     </tr>`).join('');
 
   return `
     <div class="table-scroll">
       <table class="units-table">
+        <caption class="visually-hidden">${escapeHtml(t('project.units'))} – ${escapeHtml(tr(p.name))}</caption>
         <thead>
           <tr>
             <th scope="col">${escapeHtml(t('unit.no'))}</th>
