@@ -607,9 +607,9 @@ const projects = [
     "order": 40,
     "id": "aglavrou",
     "name": {
-      "en": "Aglavrou",
-      "tr": "Aglavrou",
-      "el": "Αγλαύρου"
+      "en": "Aglavrou 19",
+      "tr": "Aglavrou 19",
+      "el": "Αγλαύρου 19"
     },
     "area": {
       "en": "Koukaki, Athens",
@@ -694,9 +694,9 @@ const projects = [
     "order": 50,
     "id": "victoria",
     "name": {
-      "en": "Apartment in Victoria",
-      "tr": "Victoria'da daire",
-      "el": "Διαμέρισμα στη Βικτώρια"
+      "en": "Aristotelous 103",
+      "tr": "Aristotelous 103",
+      "el": "Αριστοτέλους 103"
     },
     "area": {
       "en": "Victoria, Athens",
@@ -882,9 +882,9 @@ const projects = [
     "order": 80,
     "id": "kallithea-1",
     "name": {
-      "en": "Apartment in Kallithea",
-      "tr": "Kallithea'da daire",
-      "el": "Διαμέρισμα στην Καλλιθέα"
+      "en": "Gripari 52",
+      "tr": "Gripari 52",
+      "el": "Γριπάρη 52"
     },
     "area": {
       "en": "Kallithea, Athens",
